@@ -1,0 +1,107 @@
+{
+  "source": "simonw",
+  "date": "2026-11-29",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-11-28T17:45:40Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design",
+      "links": [
+        {
+          "title": "essential for the breeding season",
+          "url": "https://www.theguardian.com/world/2026/jan/13/nz-kakapo-mating-season",
+          "site": "theguardian.com"
+        },
+        {
+          "title": "Boxy SVG",
+          "url": "https://boxy-svg.com/app",
+          "site": "boxy-svg.com"
+        },
+        {
+          "title": "Ideogram 4.0",
+          "url": "https://ideogram.ai/models/4.0/",
+          "site": "ideogram.ai"
+        },
+        {
+          "title": "Omni",
+          "url": "https://deepmind.google/models/gemini-omni/",
+          "site": "deepmind.google"
+        },
+        {
+          "title": "sunset Sora",
+          "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+          "site": "help.openai.com"
+        },
+        {
+          "title": "Claude Design",
+          "url": "https://claude.com/product/design",
+          "site": "claude.com"
+        },
+        {
+          "title": "bitter lesson",
+          "url": "https://en.wikipedia.org/wiki/Bitter_lesson",
+          "site": "en.wikipedia.org"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-11-28T06:28:23Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "links": [
+        {
+          "title": "datasette-charts-pie 0.1a0",
+          "url": "https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0",
+          "site": "github.com"
+        },
+        {
+          "title": "datasette-charts",
+          "url": "https://charts.datasette.io",
+          "site": "charts.datasette.io"
+        },
+        {
+          "title": "Pie",
+          "url": "https://lite.datasette.io/?install=datasette-charts-pie#/content/pypi_packages#chart=%7B%22v%22%3A1%2C%22type%22%3A%22pie%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22license%22%2C%22limit%22%3A10%2C%22other%22%3Atrue%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%2C%22options%22%3A%7B%22labels%22%3A%22percent%22%2C%22sweep%22%3A%22full%22%7D%7D",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "Donut",
+          "url": "https://lite.datasette.io/?install=datasette-charts-pie#/content/stats#chart=%7B%22v%22%3A1%2C%22type%22%3A%22donut%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22package%22%2C%22limit%22%3A6%2C%22other%22%3Atrue%7D%2C%22y%22%3A%7B%22column%22%3A%22downloads%22%2C%22aggregate%22%3A%22sum%22%7D%7D%2C%22options%22%3A%7B%22labels%22%3A%22percent%22%2C%22sweep%22%3A%22full%22%2C%22center%22%3A%22total%22%7D%7D",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "Sunburst",
+          "url": "https://lite.datasette.io/?install=datasette-charts-pie#/content/releases#chart=%7B%22v%22%3A1%2C%22type%22%3A%22sunburst%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22author%22%2C%22limit%22%3A6%7D%2C%22series%22%3A%7B%22column%22%3A%22repo%22%2C%22limit%22%3A5%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%7D",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "Rose",
+          "url": "https://lite.datasette.io/?install=datasette-charts-pie#/content/releases#chart=%7B%22v%22%3A1%2C%22type%22%3A%22rose%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22published_at%22%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%2C%22options%22%3A%7B%22cycle%22%3A%22hour%22%7D%7D",
+          "site": "lite.datasette.io"
+        }
+      ]
+    }
+  ]
+}
