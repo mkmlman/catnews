@@ -1,0 +1,200 @@
+{
+  "source": "simonw",
+  "date": "2026-11-30",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-11-29T23:58:09Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing",
+      "links": [
+        {
+          "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Wil",
+          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "site": "lennysnewsletter.com"
+        },
+        {
+          "title": "1:04:49",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=3889s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "the YouTube version",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+          "site": "youtube.com"
+        },
+        {
+          "title": "7:17",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=437s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "11:00",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=660s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "14:33",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=873s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "17:15",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=1035s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "22:38",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=1358s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "28:14",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=1694s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "34:18",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=2058s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "37:10",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=2230s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "40:26",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=2426s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "42:19",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=2539s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "44:33",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=2673s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "49:25",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=2965s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "52:59",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=3179s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "57:58",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=3478s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "1:01:09",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=3669s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "1:06:32",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=3992s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "1:08:19",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=4099s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "1:10:08",
+          "url": "https://www.youtube.com/watch?v=izuAcwXLDso&t=4208s",
+          "site": "youtube.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-11-29T22:28:22Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "links": [
+        {
+          "title": "sqlite-utils 4.2.2",
+          "url": "https://github.com/simonw/sqlite-utils/releases/tag/4.2.2",
+          "site": "github.com"
+        },
+        {
+          "title": "sqlite-utils",
+          "url": "https://sqlite-utils.datasette.io/",
+          "site": "sqlite-utils.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-11-28T02:50:55Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. Tags: datasette-charts , datasette , visualization",
+      "links": [
+        {
+          "title": "datasette-charts 0.5a0",
+          "url": "https://github.com/datasette/datasette-charts/releases/tag/0.5a0",
+          "site": "github.com"
+        },
+        {
+          "title": "Calendar heatmaps",
+          "url": "https://charts.datasette.io/gallery/#calendar_heatmap",
+          "site": "charts.datasette.io"
+        },
+        {
+          "title": "Box plots",
+          "url": "https://charts.datasette.io/gallery/#box_plot",
+          "site": "charts.datasette.io"
+        },
+        {
+          "title": "Active over time",
+          "url": "https://charts.datasette.io/gallery/#active_count",
+          "site": "charts.datasette.io"
+        },
+        {
+          "title": "a calendar heat map demo",
+          "url": "https://lite.datasette.io/?install=datasette-charts#/content/releases%23chart=%7B%22v%22%3A1%2C%22type%22%3A%22calendar_heatmap%22%2C%22encoding%22%3A%7B%22x%22%3A%7B%22column%22%3A%22published_at%22%7D%2C%22y%22%3A%7B%22aggregate%22%3A%22count%22%7D%7D%2C%22options%22%3A%7B%22years%22%3A%223%22%7D%7D",
+          "site": "lite.datasette.io"
+        }
+      ]
+    }
+  ]
+}
