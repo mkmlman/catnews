@@ -1,0 +1,40 @@
+{
+  "source": "github",
+  "date": "2026-11-30",
+  "stories": [
+    {
+      "source": "github",
+      "title": "gitdesk-windows — Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+      "url": "https://github.com/flint63-code/gitdesk-windows",
+      "author": "flint63-code",
+      "external_id": "flint63-code/gitdesk-windows",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-11-27T15:14:35Z",
+      "score": 1686,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "windows-video-downloader-gui — Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+      "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+      "author": "nocta1554",
+      "external_id": "nocta1554/windows-video-downloader-gui",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-11-27T15:39:05Z",
+      "score": 1577,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+      "links": []
+    }
+  ]
+}
