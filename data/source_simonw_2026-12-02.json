@@ -1,0 +1,211 @@
+{
+  "source": "simonw",
+  "date": "2026-12-02",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-01T23:59:01Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a tab",
+      "links": [
+        {
+          "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+          "url": "https://www.youtube.com/watch?v=_M0VqicJWqA",
+          "site": "youtube.com"
+        },
+        {
+          "title": "Datasette 1.0a46",
+          "url": "https://docs.datasette.io/en/latest/changelog.html#a46-2026-12-01",
+          "site": "docs.datasette.io"
+        },
+        {
+          "title": "iNaturalist",
+          "url": "https://www.inaturalist.org/home",
+          "site": "inaturalist.org"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-01T23:08:10Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+      "links": [
+        {
+          "title": "datasette 1.0a46",
+          "url": "https://github.com/simonw/datasette/releases/tag/1.0a46",
+          "site": "github.com"
+        },
+        {
+          "title": "many-to-many feature",
+          "url": "https://docs.datasette.io/en/latest/many_to_many.html#seeing-related-rows",
+          "site": "docs.datasette.io"
+        },
+        {
+          "title": "this legislators database page for Alexandria Ocasio-Cortez",
+          "url": "https://datasette.io/legislators/legislators/O000172",
+          "site": "datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/1/ty/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-01T21:53:09Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+      "links": [
+        {
+          "title": "ty 1.0",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "site": "astral.sh"
+        },
+        {
+          "title": "built-in support for Django",
+          "url": "https://docs.astral.sh/ty/features/third-party/django/",
+          "site": "docs.astral.sh"
+        },
+        {
+          "title": "django-types",
+          "url": "https://pypi.org/project/django-types/",
+          "site": "pypi.org"
+        },
+        {
+          "title": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50717444",
+          "site": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-01T20:48:54Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can be",
+      "links": [
+        {
+          "title": "AT Protocol: The Spaces Public Beta is Now Live",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "site": "atproto.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-01T16:10:18Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+      "links": [
+        {
+          "title": "Josh Dunsterville",
+          "url": "https://twitter.com/neversitdull/status/2127633937069682742",
+          "site": "twitter.com"
+        },
+        {
+          "title": "Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "site": "grok.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-01T00:04:32Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+      "links": [
+        {
+          "title": "datasette 1.0a45",
+          "url": "https://github.com/simonw/datasette/releases/tag/1.0a45",
+          "site": "github.com"
+        },
+        {
+          "title": "documentation",
+          "url": "https://docs.datasette.io/en/latest/many_to_many.html",
+          "site": "docs.datasette.io"
+        },
+        {
+          "title": "in the PR for the new feature",
+          "url": "https://github.com/simonw/datasette/pull/3133",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-11-30T19:57:27Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "links": []
+    }
+  ]
+}
