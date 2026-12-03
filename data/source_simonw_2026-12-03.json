@@ -1,0 +1,85 @@
+{
+  "source": "simonw",
+  "date": "2026-12-03",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-03T05:06:41Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
+      "links": [
+        {
+          "title": "Matthew Prince",
+          "url": "https://twitter.com/eastdakota/status/2128329678633287903",
+          "site": "twitter.com"
+        },
+        {
+          "title": "the Joint statement",
+          "url": "https://twitter.com/anthropicai/status/2128328091781226844",
+          "site": "twitter.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-02T23:59:03Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
+      "links": [
+        {
+          "title": "Datasette Charts: Datasette Advent Day 2",
+          "url": "https://www.youtube.com/watch?v=gRBVV3mzfgA",
+          "site": "youtube.com"
+        },
+        {
+          "title": "Datasette Charts",
+          "url": "https://charts.datasette.io/",
+          "site": "charts.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-02T20:09:05Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal. This new column ordering is reflected in the URL, but is also be saved to localStorage so that when you return to a table it remembers your preferences. Related rows are displayed using a label. Datasette defaults to using a name or column table, but this release introduces the ability to configure a template like {first_name} {last_name} which brings in label data from more",
+      "links": [
+        {
+          "title": "datasette 1.0a47",
+          "url": "https://github.com/simonw/datasette/releases/tag/1.0a47",
+          "site": "github.com"
+        }
+      ]
+    }
+  ]
+}
