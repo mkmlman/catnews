@@ -1,0 +1,57 @@
+{
+  "source": "github",
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "source": "github",
+      "title": "keystone — A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camer…",
+      "url": "https://github.com/seeARMS/keystone",
+      "author": "seeARMS",
+      "external_id": "seeARMS/keystone",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-01T19:40:17Z",
+      "score": 964,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "mcpfs — MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "author": "openai",
+      "external_id": "openai/mcpfs",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-01T22:52:12Z",
+      "score": 883,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "MCP Filesystem Tools",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "g1-multiline-research — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "author": "RX-003",
+      "external_id": "RX-003/g1-multiline-research",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-03T15:07:52Z",
+      "score": 813,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "links": []
+    }
+  ]
+}

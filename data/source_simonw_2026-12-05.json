@@ -1,0 +1,148 @@
+{
+  "source": "simonw",
+  "date": "2026-12-05",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-05T06:14:18Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
+      "links": [
+        {
+          "title": "Lawrence Lessig",
+          "url": "https://twitter.com/lessig/status/2117700723345338412",
+          "site": "twitter.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-04T23:54:46Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+      "links": [
+        {
+          "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+          "url": "https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11",
+          "site": "talkpython.fm"
+        },
+        {
+          "title": "Datasette Lite",
+          "url": "https://lite.datasette.io/",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "Datasette Agent",
+          "url": "https://agent.datasette.io/",
+          "site": "agent.datasette.io"
+        },
+        {
+          "title": "PSF annual fundraiser",
+          "url": "https://donate.python.org/",
+          "site": "donate.python.org"
+        },
+        {
+          "title": "Call for Proposals for PyCon US 2027",
+          "url": "https://us.pycon.org/2027/speaking/guidelines/",
+          "site": "us.pycon.org"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-04T23:34:10Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+      "links": [
+        {
+          "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent",
+          "url": "https://www.youtube.com/watch?v=NbAp4H3FQms",
+          "site": "youtube.com"
+        },
+        {
+          "title": "lite.datasette.io",
+          "url": "https://lite.datasette.io/",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "Pyodide",
+          "url": "https://pyodide.org/",
+          "site": "pyodide.org"
+        },
+        {
+          "title": "2019 Squirrel Census",
+          "url": "https://2019.thesquirrelcensus.com/",
+          "site": "2019.thesquirrelcensus.com"
+        },
+        {
+          "title": "on a map in Datasette Lite",
+          "url": "https://lite.datasette.io/?ref=main&csv=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmain%2Fdata%2F2019%2F2019-10-29%2Fnyc_squirrels.csv&install=datasette-maplibre#/data/nyc_squirrels?_facet=primary_fur_color&_facet=highlight_fur_color&_facet=eating#map=12.5/40.78343/-73.96661",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "Datasette Lite documentation",
+          "url": "https://github.com/simonw/datasette-lite/blob/main/README.md",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/4/november/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-04T18:48:52Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+      "links": [
+        {
+          "title": "sponsors-only monthly newsletter",
+          "url": "https://github.com/sponsors/simonw/",
+          "site": "github.com"
+        },
+        {
+          "title": "access it here",
+          "url": "https://github.com/simonw-private/monthly/blob/main/2026-11-november.md",
+          "site": "github.com"
+        }
+      ]
+    }
+  ]
+}
