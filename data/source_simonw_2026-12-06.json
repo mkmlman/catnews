@@ -1,0 +1,105 @@
+{
+  "source": "simonw",
+  "date": "2026-12-06",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-05T23:57:34Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+      "links": [
+        {
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (",
+          "url": "https://www.youtube.com/watch?v=K3cf-0cBg9A",
+          "site": "youtube.com"
+        },
+        {
+          "title": "Datasette Agent",
+          "url": "https://agent.datasette.io/",
+          "site": "agent.datasette.io"
+        },
+        {
+          "title": "Datasette Charts",
+          "url": "https://charts.datasette.io/",
+          "site": "charts.datasette.io"
+        },
+        {
+          "title": "datasette.io",
+          "url": "https://datasette.io/",
+          "site": "datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-05T23:12:52Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+      "links": [
+        {
+          "title": "datasette-llm 0.2a0",
+          "url": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+          "site": "github.com"
+        },
+        {
+          "title": "LLM",
+          "url": "https://llm.datasette.io/",
+          "site": "llm.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-05T18:13:53Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . — Joint statement from OpenAI and Anthropic , on recent advances in cryptography Tags: anthropic , ai-security-research , openai , cryptography , ai",
+      "links": [
+        {
+          "title": "government’s call⁠",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "site": "cisa.gov"
+        },
+        {
+          "title": "Anthropic’s recent papers on lattice cryptography⁠",
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+          "site": "github.com"
+        },
+        {
+          "title": "Joint statement from OpenAI and Anthropic",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "site": "openai.com"
+        }
+      ]
+    }
+  ]
+}
