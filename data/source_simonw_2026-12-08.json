@@ -1,0 +1,145 @@
+{
+  "source": "simonw",
+  "date": "2026-12-08",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/7/llm/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-07T23:57:32Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http:",
+      "links": [
+        {
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integrati",
+          "url": "https://www.youtube.com/watch?v=Sseapp4W3yk",
+          "site": "youtube.com"
+        },
+        {
+          "title": "advent calendar series",
+          "url": "https://datasette.io/advent",
+          "site": "datasette.io"
+        },
+        {
+          "title": "LLM",
+          "url": "https://llm.datasette.io/",
+          "site": "llm.datasette.io"
+        },
+        {
+          "title": "from LLM 0.32 in August",
+          "url": "https://llm.datasette.io/en/stable/changelog.html#openai-responses-api-and-reasoning",
+          "site": "llm.datasette.io"
+        },
+        {
+          "title": "llm openai endpoint",
+          "url": "https://llm.datasette.io/en/stable/other-models.html#run-against-an-endpoint-without-configuring-it",
+          "site": "llm.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-07T21:46:56Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record fr",
+      "links": [
+        {
+          "title": "released their new Transcribe 2 family",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "site": "cohere.com"
+        },
+        {
+          "title": "the Hugging Face OpenASR leaderboard",
+          "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
+          "site": "huggingface.co"
+        },
+        {
+          "title": "full model",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main",
+          "site": "huggingface.co"
+        },
+        {
+          "title": "the Nano model",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/tree/main",
+          "site": "huggingface.co"
+        },
+        {
+          "title": "a live demo here",
+          "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+          "site": "huggingface.co"
+        },
+        {
+          "title": "Claude Code Remote Control",
+          "url": "https://code.claude.com/docs/en/remote-control",
+          "site": "code.claude.com"
+        },
+        {
+          "title": "Tailscale",
+          "url": "https://tailscale.com",
+          "site": "tailscale.com"
+        },
+        {
+          "title": "simonw/cohere-transcribe-ui",
+          "url": "https://github.com/simonw/cohere-transcribe-ui",
+          "site": "github.com"
+        },
+        {
+          "title": "a video demo",
+          "url": "https://www.youtube.com/watch?v=Zru_YHvgCFM",
+          "site": "youtube.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-07T07:03:41Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette",
+      "links": [
+        {
+          "title": "datasette-llm 0.3a0",
+          "url": "https://github.com/datasette/datasette-llm/releases/tag/0.3a0",
+          "site": "github.com"
+        },
+        {
+          "title": "#14",
+          "url": "https://github.com/datasette/datasette-llm/pull/14",
+          "site": "github.com"
+        },
+        {
+          "title": "at 4m26s",
+          "url": "https://www.youtube.com/watch?v=Sseapp4W3yk&t=266s",
+          "site": "youtube.com"
+        }
+      ]
+    }
+  ]
+}
