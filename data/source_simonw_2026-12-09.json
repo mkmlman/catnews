@@ -1,0 +1,277 @@
+{
+  "source": "simonw",
+  "date": "2026-12-09",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-09T05:52:48Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables. Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. Video in PR . You can now configure Datasette to allow CORS requests from ",
+      "links": [
+        {
+          "title": "datasette 1.0a48",
+          "url": "https://github.com/simonw/datasette/releases/tag/1.0a48",
+          "site": "github.com"
+        },
+        {
+          "title": "in the PR",
+          "url": "https://github.com/simonw/datasette/pull/3174",
+          "site": "github.com"
+        },
+        {
+          "title": "demonstrated that one",
+          "url": "https://www.youtube.com/watch?v=bCYrY5N1Rzo&t=157s",
+          "site": "youtube.com"
+        },
+        {
+          "title": "trusted stored queries",
+          "url": "https://docs.datasette.io/en/latest/sql_queries.html#trusted-stored-queries",
+          "site": "docs.datasette.io"
+        },
+        {
+          "title": "Video in PR",
+          "url": "https://github.com/simonw/datasette/pull/3184",
+          "site": "github.com"
+        },
+        {
+          "title": "allow CORS requests",
+          "url": "https://docs.datasette.io/en/latest/configuration.html#configuration-reference-cors",
+          "site": "docs.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-09T04:01:29Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new Spaces mechanism , which entered public beta on December 1st . Here's what I see when I'm signed in: I've shared a copy of the NYC squirrel census , compiled into a SQLite database. You can see the dbshare.town page for that here , but note that the actual data is stored in my PDS. If you click the \"Open in Datasette Lite\" link you'll get a URL like this one: https://lite.dataset",
+      "links": [
+        {
+          "title": "dbshare.town",
+          "url": "https://dbshare.town/",
+          "site": "dbshare.town"
+        },
+        {
+          "title": "AT Protocol",
+          "url": "https://atproto.com",
+          "site": "atproto.com"
+        },
+        {
+          "title": "Spaces mechanism",
+          "url": "https://atproto.com/guides/spaces",
+          "site": "atproto.com"
+        },
+        {
+          "title": "on December 1st",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "site": "atproto.com"
+        },
+        {
+          "title": "NYC squirrel census",
+          "url": "https://github.com/mine-cetinkaya-rundel/nycsquirrels18",
+          "site": "github.com"
+        },
+        {
+          "title": "dbshare.town page for that here",
+          "url": "https://dbshare.town/@simonwillison.net/3n46v7zz7ud2d",
+          "site": "dbshare.town"
+        },
+        {
+          "title": "https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.hos",
+          "url": "https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "listed in the getBlob documentation",
+          "url": "https://atp.readthedocs.io/en/latest/models/com/atproto/sync/getBlob/",
+          "site": "atp.readthedocs.io"
+        },
+        {
+          "title": "A guide to potential liability pitfalls for people running a Mas",
+          "url": "https://denise.dreamwidth.org/91757.html",
+          "site": "denise.dreamwidth.org"
+        },
+        {
+          "title": "dbshare.town/client-metadata.json",
+          "url": "https://dbshare.town/client-metadata.json",
+          "site": "dbshare.town"
+        },
+        {
+          "title": "for what it's worth",
+          "url": "https://atproto.com/specs/repository",
+          "site": "atproto.com"
+        },
+        {
+          "title": "documented here",
+          "url": "https://github.com/bluesky-social/proposals/tree/main/0016-permissioned-data#oauth-scopes",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-08T23:58:28Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
+      "links": [
+        {
+          "title": "The Datasette JSON API (Datasette Advent Day 8)",
+          "url": "https://www.youtube.com/watch?v=bCYrY5N1Rzo",
+          "site": "youtube.com"
+        },
+        {
+          "title": "Datasette 1.0 alpha JSON API",
+          "url": "https://docs.datasette.io/en/latest/json_api.html",
+          "site": "docs.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-08T22:38:00Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+      "links": [
+        {
+          "title": "Earshot: speech to text that stays on your device",
+          "url": "https://robert.wittams.com/posts/earshot/",
+          "site": "robert.wittams.com"
+        },
+        {
+          "title": "port the model to ONNX",
+          "url": "https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4",
+          "site": "huggingface.co"
+        },
+        {
+          "title": "the Hugging Face Spaces demo",
+          "url": "https://huggingface.co/spaces/rjwittams/earshot",
+          "site": "huggingface.co"
+        },
+        {
+          "title": "@rjwittams",
+          "url": "https://twitter.com/rjwittams/status/2130394749550924055",
+          "site": "twitter.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-08T19:17:25Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+      "links": [
+        {
+          "title": "Usage Policy",
+          "url": "https://www.anthropic.com/legal/aup",
+          "site": "anthropic.com"
+        },
+        {
+          "title": "Anthropic",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "site": "claude.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette 0.65.7",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-08T03:34:43Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+      "links": [
+        {
+          "title": "datasette 0.65.7",
+          "url": "https://github.com/simonw/datasette/releases/tag/0.65.7",
+          "site": "github.com"
+        },
+        {
+          "title": "#3172",
+          "url": "https://github.com/simonw/datasette/issues/3172",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Datasette release notes to Markdown",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-07T02:22:36Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to get Markdown back out again - but I still had to do manual cleanup on that every time I used it. I now have a page I can visit which uses Pyodide to run Sphinx against the latest copy of the rST release notes, fetched directly from GitHub. Tags: markdown , pyodide , datasette , sphinx-docs , python , restructuredtext",
+      "links": [
+        {
+          "title": "as a changelog.rst file",
+          "url": "https://github.com/simonw/datasette/blob/main/docs/changelog.rst",
+          "site": "github.com"
+        }
+      ]
+    }
+  ]
+}
