@@ -1,0 +1,40 @@
+{
+  "source": "github",
+  "date": "2026-12-10",
+  "stories": [
+    {
+      "source": "github",
+      "title": "quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interv…",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "author": "51bodila",
+      "external_id": "51bodila/quant-trading-math",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-09T22:03:13Z",
+      "score": 3019,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face track…",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "author": "Misakago",
+      "external_id": "Misakago/langcore-live2d-studio",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-09T12:17:22Z",
+      "score": 1623,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "links": []
+    }
+  ]
+}
