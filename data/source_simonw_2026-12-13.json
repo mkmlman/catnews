@@ -1,0 +1,359 @@
+{
+  "source": "simonw",
+  "date": "2026-12-13",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-13T22:16:51Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model,",
+      "links": [
+        {
+          "title": "new GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "site": "openai.com"
+        },
+        {
+          "title": "shared his result",
+          "url": "https://twitter.com/matthewberman/status/2131483662709592168",
+          "site": "twitter.com"
+        },
+        {
+          "title": "earlier this year",
+          "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+          "site": "help.openai.com"
+        },
+        {
+          "title": "ChatGPT Images 2.6",
+          "url": "https://openai.com/index/introducing-images-2-6/",
+          "site": "openai.com"
+        },
+        {
+          "title": "this markdown file",
+          "url": "https://github.com/simonw/zero-likes/blob/main/Zero-Likes-prompts.md",
+          "site": "github.com"
+        },
+        {
+          "title": "own words",
+          "url": "https://gist.github.com/simonw/52dba1b614081fcad5763a1a738cd7c6",
+          "site": "gist.github.com"
+        },
+        {
+          "title": "pushed to this GitHub repository",
+          "url": "https://github.com/simonw/zero-likes",
+          "site": "github.com"
+        },
+        {
+          "title": "tears.h",
+          "url": "https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/tears.h",
+          "site": "github.com"
+        },
+        {
+          "title": "money.h",
+          "url": "https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/money.h",
+          "site": "github.com"
+        },
+        {
+          "title": "cycling.h",
+          "url": "https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/cycling.h",
+          "site": "github.com"
+        },
+        {
+          "title": "CMU's Flite",
+          "url": "https://github.com/festvox/flite",
+          "site": "github.com"
+        },
+        {
+          "title": "by Python ctypes in speech.py",
+          "url": "https://github.com/simonw/zero-likes/blob/e73f43fb6e965c35ea1dc71b767d479785b93286/speech.py",
+          "site": "github.com"
+        },
+        {
+          "title": "FluidSynth",
+          "url": "https://github.com/fluidsynth/fluidsynth",
+          "site": "github.com"
+        },
+        {
+          "title": "TimGM6mb.sf2",
+          "url": "https://timbrechbill.com/saxguru/Timidity.php",
+          "site": "timbrechbill.com"
+        },
+        {
+          "title": "by this type.js Node script",
+          "url": "https://github.com/simonw/zero-likes/blob/main/type.js",
+          "site": "github.com"
+        },
+        {
+          "title": "on the PR",
+          "url": "https://github.com/simonw/battledrones/pull/51",
+          "site": "github.com"
+        },
+        {
+          "title": "via this Cloudflare Pages preview",
+          "url": "https://d98c2ba2-battledrones.simonw.workers.dev/",
+          "site": "d98c2ba2-battledrones.simonw.workers.dev"
+        },
+        {
+          "title": "shared this image",
+          "url": "https://x.com/zeeg/status/2131913871875281297",
+          "site": "x.com"
+        },
+        {
+          "title": "December 13, 2026 on Twitter",
+          "url": "https://twitter.com/victornunez/status/2132140748183109859",
+          "site": "twitter.com"
+        },
+        {
+          "title": "December 11, 2026 on Twitter",
+          "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
+          "site": "twitter.com"
+        },
+        {
+          "title": "explore in your browser",
+          "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site",
+          "site": "afterlight-piscine-des-ormes.openai.chatgpt.site"
+        },
+        {
+          "title": "December 12, 2026 on Twitter",
+          "url": "https://twitter.com/Dimillian/status/2131676819099361417",
+          "site": "twitter.com"
+        },
+        {
+          "title": "December 11, 2026 on Twitter",
+          "url": "https://twitter.com/emollick/status/2131606595498893821",
+          "site": "twitter.com"
+        },
+        {
+          "title": "December 12, 2026 on Twitter",
+          "url": "https://twitter.com/krishnerkar/status/2131877531280347304",
+          "site": "twitter.com"
+        },
+        {
+          "title": "December 12, 2026 on Twitter",
+          "url": "https://twitter.com/goodside/status/2131894788362486042",
+          "site": "twitter.com"
+        },
+        {
+          "title": "voice-controlled version",
+          "url": "https://t.co/9Ulxot1pLK",
+          "site": "t.co"
+        },
+        {
+          "title": "December 13, 2026 on Twitter",
+          "url": "https://twitter.com/genmon/status/2132089244768464967",
+          "site": "twitter.com"
+        },
+        {
+          "title": "December 11, 2026 on Twitter",
+          "url": "https://twitter.com/gabrielchua/status/2131479019971555620",
+          "site": "twitter.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-12T23:54:53Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky",
+      "links": [
+        {
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Data",
+          "url": "https://www.youtube.com/watch?v=f6HoRQdFVXw",
+          "site": "youtube.com"
+        },
+        {
+          "title": "datasette-auth-atproto",
+          "url": "https://github.com/datasette/datasette-auth-atproto",
+          "site": "github.com"
+        },
+        {
+          "title": "datasette-auth-github",
+          "url": "https://github.com/simonw/datasette-auth-github",
+          "site": "github.com"
+        },
+        {
+          "title": "full documentation",
+          "url": "https://docs.datasette.io/en/latest/authentication.html",
+          "site": "docs.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-12T23:35:39Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky , datasette , openai",
+      "links": [
+        {
+          "title": "datasette-auth-atproto 0.1",
+          "url": "https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1",
+          "site": "github.com"
+        },
+        {
+          "title": "today's advent video",
+          "url": "https://github.com/datasette/datasette-auth-atproto",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-11T23:52:35Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent",
+      "links": [
+        {
+          "title": "Adding GraphQL support to Datasette, and assembling queries with",
+          "url": "https://www.youtube.com/watch?v=3t8vW4eu6eM",
+          "site": "youtube.com"
+        },
+        {
+          "title": "datasette-graphql",
+          "url": "https://github.com/simonw/datasette-graphql",
+          "site": "github.com"
+        },
+        {
+          "title": "latest release",
+          "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0",
+          "site": "github.com"
+        },
+        {
+          "title": "Datasette Agent",
+          "url": "https://agent.datasette.io/",
+          "site": "agent.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-11T22:30:41Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both sta",
+      "links": [
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "site": "openai.com"
+        },
+        {
+          "title": "rate Fable 5.2 Max a point ahead of GPT 6. Astra Max",
+          "url": "https://x.com/ArtificialAnlys/status/2131467789378683090",
+          "site": "x.com"
+        },
+        {
+          "title": "the new model page",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "site": "developers.openai.com"
+        },
+        {
+          "title": "audio",
+          "url": "https://developers.openai.com/api/docs/guides/audio-understanding",
+          "site": "developers.openai.com"
+        },
+        {
+          "title": "video understanding tool",
+          "url": "https://developers.openai.com/api/docs/guides/tools-video-understanding",
+          "site": "developers.openai.com"
+        },
+        {
+          "title": "persistent reasoning",
+          "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+          "site": "developers.openai.com"
+        },
+        {
+          "title": "this recreated video",
+          "url": "https://twitter.com/sharifshameem/status/2131470229683548483",
+          "site": "twitter.com"
+        },
+        {
+          "title": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50857431",
+          "site": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-11T21:16:05Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "links": [
+        {
+          "title": "datasette-graphql 3.2a0",
+          "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0",
+          "site": "github.com"
+        },
+        {
+          "title": "Datasette Agent",
+          "url": "https://agent.datasette.io/",
+          "site": "agent.datasette.io"
+        },
+        {
+          "title": "#110",
+          "url": "https://github.com/simonw/datasette-graphql/pull/110",
+          "site": "github.com"
+        }
+      ]
+    }
+  ]
+}
