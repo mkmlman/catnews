@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "sources": {
     "hn": {
       "state": "ok",
-      "snapshot_date": "2026-12-13",
-      "checked_date": "2026-12-13",
+      "snapshot_date": "2026-12-15",
+      "checked_date": "2026-12-15",
       "stories": 25
+    },
+    "arxiv": {
+      "state": "ok",
+      "snapshot_date": "2026-12-15",
+      "checked_date": "2026-12-15",
+      "stories": 15
     },
     "github": {
       "state": "ok",
-      "snapshot_date": "2026-12-13",
-      "checked_date": "2026-12-13",
-      "stories": 15
-    },
-    "simonw": {
-      "state": "ok",
-      "snapshot_date": "2026-12-13",
-      "checked_date": "2026-12-13",
-      "stories": 20
-    },
-    "arxiv": {
-      "state": "skipped",
-      "snapshot_date": "2026-12-06",
-      "checked_date": "2026-12-06",
+      "snapshot_date": "2026-12-15",
+      "checked_date": "2026-12-15",
       "stories": 15
     },
     "registerspill": {
-      "state": "skipped",
+      "state": "ok",
       "snapshot_date": "2026-11-23",
-      "checked_date": "2026-12-07",
+      "checked_date": "2026-12-15",
       "stories": 1
+    },
+    "simonw": {
+      "state": "ok",
+      "snapshot_date": "2026-12-15",
+      "checked_date": "2026-12-15",
+      "stories": 20
     }
   }
 }
