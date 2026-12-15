@@ -1,0 +1,128 @@
+{
+  "source": "simonw",
+  "date": "2026-12-15",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-14T23:52:55Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube , datasette , sqlite-utils",
+      "links": [
+        {
+          "title": "Refactoring tables in Datasette with \"extract columns\" (Datasett",
+          "url": "https://datasette.io/videos/day-14-extract-columns",
+          "site": "datasette.io"
+        },
+        {
+          "title": "PR here",
+          "url": "https://github.com/simonw/datasette/pull/3225",
+          "site": "github.com"
+        },
+        {
+          "title": "sqlite-utils extract",
+          "url": "https://sqlite-utils.datasette.io/en/stable/python-api.html#extracting-columns-into-a-separate-table",
+          "site": "sqlite-utils.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-14T23:01:10Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
+      "links": [
+        {
+          "title": "Sarah Drasner",
+          "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+          "site": "sarah.dev"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-14T22:41:58Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "links": [
+        {
+          "title": "sqlite-utils 4.4",
+          "url": "https://github.com/simonw/sqlite-utils/releases/tag/4.4",
+          "site": "github.com"
+        },
+        {
+          "title": "inspect or modify the replacement table",
+          "url": "https://sqlite-utils.datasette.io/en/latest/python-api.html#python-api-before-swap",
+          "site": "sqlite-utils.datasette.io"
+        },
+        {
+          "title": "#1064",
+          "url": "https://github.com/simonw/sqlite-utils/pull/1064",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-13T23:45:15Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+      "links": [
+        {
+          "title": "shot-scraper video, to help agents make videos of their work (Da",
+          "url": "https://www.youtube.com/watch?v=jvSoHC_Phfg",
+          "site": "youtube.com"
+        },
+        {
+          "title": "shot-scraper",
+          "url": "https://shot-scraper.datasette.io/",
+          "site": "shot-scraper.datasette.io"
+        },
+        {
+          "title": "shot-scraper video",
+          "url": "https://shot-scraper.datasette.io/en/stable/video.html",
+          "site": "shot-scraper.datasette.io"
+        }
+      ]
+    }
+  ]
+}

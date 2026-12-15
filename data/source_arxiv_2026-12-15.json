@@ -1,0 +1,313 @@
+{
+  "source": "arxiv",
+  "date": "2026-12-15",
+  "stories": [
+    {
+      "source": "arxiv",
+      "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2612.20339v1",
+      "author": "Yusheng Zheng",
+      "external_id": "2612.20339v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Yusheng Zheng",
+        "Wenhui Zhang",
+        "Cong Wang"
+      ],
+      "category": "cs.OS",
+      "published": "2026-12-13T01:18:09Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "An agent can write and run code over private data, saves successful scripts as skills, and call a hosted services using a secret key. A single poisoned input can turn this workflow against its owner: generated code may upload private data under an attacker's key, persist a malicious skill, or race the sandbox charged with containing it. Containment must hold even when the model is steered. We present SBX, an unprivileged Linux process sandbox for self-evolving agents. SBX combines Landlock, seccomp with staged writes and proxy-side credential injection. Its central challenge is a TOCTOU race in user notification: after a supervisor checks pointer arguments and permits a syscall to continue, the kernel may reread attacker-modified memory. SBX follows a mediation discipline: decide on a supervisor-owned copy, execute network calls and file opens on the worker's behalf, and continue only wh",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "From Predictive Evidence to Ethical Judgment: A Retrospective Audit of Automobile Insurance Models",
+      "url": "https://arxiv.org/abs/2612.20338v1",
+      "author": "Michelle L. Wu",
+      "external_id": "2612.20338v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Michelle L. Wu"
+      ],
+      "category": "cs.CY",
+      "published": "2026-12-13T01:15:41Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Insurance AI raises questions about consent, discrimination, explainability, and institutional responsibility. This paper develops five ethical standards through Kantian, utilitarian, and Rawlsian perspectives and connects empirical evidence to proposed decisions and accountable roles. A retrospective automobile-insurance audit examines 10,301 deduplicated records, including 3,091 held-out records and 800 positive claim labels. CatBoost and logistic regression achieve AUCs of 0.8116 and 0.8104, with a paired difference of 0.0012 (95\\% interval [-0.0086, 0.0111]). At threshold 0.5, their known-age equalized-odds gaps are 0.4274 and 0.1346. Conservative simultaneous bounds for the difference include zero, while an exploratory candidate-identifier split reduces the disparity contrast to 0.0201. A supplemental Gamma model achieves conditional-amount RMSE of 7,617.91 versus 7,635.53 for the m",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "CogFaith: Counterfactual Auditing of LLM Rationales for Cognitive Screening from Language",
+      "url": "https://arxiv.org/abs/2612.20329v1",
+      "author": "Xuan Zhang",
+      "external_id": "2612.20329v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Xuan Zhang",
+        "Guiling Wang"
+      ],
+      "category": "cs.CL",
+      "published": "2026-12-13T00:47:05Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Large language models (LLMs) are increasingly explored for language-based cognitive screening from picture-description speech, such as the classic Cookie Theft task, and can provide natural-language rationales alongside their predictions. In clinical and caregiving settings, these rationales are not incidental: they may shape how clinicians interpret a cognitive change or plan follow-up care, so whether a model's stated reasons actually reflect its underlying judgment is a practical safety concern, not just an interpretability curiosity. We introduce CogFaith, a counterfactual framework for auditing the behavioral faithfulness of LLM-generated rationales. For each transcript, the target LLM produces a prediction and free-form reasons with cited evidence; the reasons are mapped to cognitive-linguistic categories, the cited evidence is locally removed, and the same model re-evaluates the e",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "Transformers Learn to Optimize In-Context Harnesses",
+      "url": "https://arxiv.org/abs/2612.20328v1",
+      "author": "Wei Huang",
+      "external_id": "2612.20328v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Wei Huang",
+        "Mingyuan Bai",
+        "Atsushi Nitanda",
+        "Taiji Suzuki"
+      ],
+      "category": "cs.LG",
+      "published": "2026-12-13T00:43:17Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Automated harness optimization improves frozen language models by revising the program around the model from execution feedback. Can a Transformer learn such a revision rule? We study in-context harnesses (ICHs): the harness is the set of demonstrations placed before each query of a frozen in-context learner, the executor. A Transformer proposer writes each new context from the previous contexts and their execution traces, and the context it proposes is executed next, so its trace feeds the following round. For a pretrained linear-attention executor for linear regression, we prove two results. First, a one-layer linear-attention proposer can be trained in this closed loop one round at a time: gradient flow on its query and key weights converges globally and exponentially in every round, using only recorded traces, and the trained loop attains the accelerated Chebyshev rate in the number ",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "Too Safe to Learn: Preference Identification through Strategic Interaction",
+      "url": "https://arxiv.org/abs/2612.20325v1",
+      "author": "Zhengye Han",
+      "external_id": "2612.20325v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Zhengye Han"
+      ],
+      "category": "cs.LG",
+      "published": "2026-12-13T00:31:34Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "An agent can learn what a partner wants by committing to a course of action, a \\emph{probe}, and observing the response. The response also carries the risk: probes that tell partners apart can be unsafe with some of them, so demanding safety with every possible partner can make learning slow or impossible. We allow a small expected number of unsafe probes, whoever the partner is, and ask how fast the agent can then learn. Suppose its model is exact, every partner may give any of finitely many responses, and safe probes alone could identify the partner. Then the asymptotically fastest strategy keeps each risky probe locked until there is enough evidence against every partner with whom it is unsafe: evidence both identifies the partner and unlocks more informative probes. With a wrong model, however, evidence can point to the wrong partner. Its direction, not its amount, then determines wh",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse",
+      "url": "https://arxiv.org/abs/2612.20324v1",
+      "author": "Yu Fei",
+      "external_id": "2612.20324v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Yu Fei",
+        "Simin Fan",
+        "Genglin Liu",
+        "Feng Yao",
+        "Jingbo Shang",
+        "Sameer Singh"
+      ],
+      "category": "cs.LG",
+      "published": "2026-12-13T00:26:52Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "On-policy distillation (OPD) is an effective way to transfer the capabilities of a large language model to a smaller one: the student model is trained on its own rollouts, with the teacher scoring every token. Existing OPD methods sample a fresh batch of rollouts for every update and use it only once. As a result, sampling and teacher scoring take most of the training time. Does a rollout have to be discarded \\emph{only} after one update? We propose Encore, a drop-in speed-up for OPD that reuses each batch for several passes. Since each reused pass moves the student further from the rollouts it trains on, Encore clips the importance ratio between the current student and the one that sampled the batch, as in PPO, to keep the two close. Across OPD and several of its variants on two 1.7B students, Encore with 2 to 8 passes trains up to 4.4x faster and matches the accuracy of single-pass tra",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "Generation in the Limit as a Criterion of Scientific Success",
+      "url": "https://arxiv.org/abs/2612.20321v1",
+      "author": "Brett Mullins",
+      "external_id": "2612.20321v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Brett Mullins"
+      ],
+      "category": "cs.LG",
+      "published": "2026-12-13T00:13:22Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Generative models are judged to be learning, rather than reproducing their training data, when their outputs are valid and novel; Kleinberg and Mullainathan's generation in the limit idealizes this standard for the task of learning a formal language. We ask what it amounts to as a criterion of success for generative AI in science. In the topological framework of formal learning theory, generation is dual to the well-studied criterion of identification in the limit: identification seeks conjectures at least as strong as the true answer, generation seeks verifiable predictions at least as weak. Novelty in generation admits two readings: a prediction may be merely unobserved, or not entailed by the evidence. Only the second, logical novelty, commits a generator to predictions the evidence does not guarantee, and unlike the first it is insensitive to how evidence is labeled. Logical generati",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "$α$-Smith: Workflow-Level Fuzzing for Agent Frameworks",
+      "url": "https://arxiv.org/abs/2612.20320v1",
+      "author": "Yifan Xiong",
+      "external_id": "2612.20320v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Yifan Xiong",
+        "Hongyuan Liang",
+        "Zhenpeng Chen",
+        "Yiling Lou"
+      ],
+      "category": "cs.SE",
+      "published": "2026-12-13T00:09:40Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Agent applications are built on top of agent frameworks, which provide reusable APIs as building blocks. Developers typically design an agent workflow, a high-level blueprint of the application logic, and implement it as an executable agent application by composing framework APIs. Bugs in agent frameworks can thus severely compromise the reliability of agent applications. However, existing fuzzers for agent frameworks primarily target individual APIs in isolation, much like unit testing, and thus overlook bugs arising from API interactions. We propose $α$-Smith, the first workflow-level generation-based fuzzing technique for agent frameworks. Analogous to system-level testing, it generates diverse workflows and instantiates them as equivalent agent applications, thus exercising a wider range of framework API interactions. $α$-Smith introduces a unified workflow language that captures com",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "Auditing Membership-Inference Claims for Geometry-Shaped Encoders",
+      "url": "https://arxiv.org/abs/2612.20319v1",
+      "author": "Shilin Zhang",
+      "external_id": "2612.20319v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Shilin Zhang",
+        "Kangning Wang"
+      ],
+      "category": "cs.CR",
+      "published": "2026-12-13T00:04:48Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Two training pipelines can release identical classifiers and still receive different membership-inference scores, measured as the area under the receiver operating characteristic curve (AUC). In a DermaMNIST pilot, bitwise-identical releases received white-box AUCs of 0.512 and 0.489 after separate shadow calibration, and most of the gap came from a reversal of score orientation. A defense is commonly evaluated by fitting a separate scorer to models trained with it, so a reported difference can reflect changes in both the release and the evaluator. We audit class-conditional geometry shaping by crossing the released models with both scorers and repeating the comparison at the selected checkpoint, a fixed epoch, and matched validation accuracy. Across five paired seeds on SVHN, the matched comparison gives an AUC decrease of about 0.026 under either fixed scorer and under separate scoring",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO",
+      "url": "https://arxiv.org/abs/2612.20318v1",
+      "author": "Pratyush Kumar",
+      "external_id": "2612.20318v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Pratyush Kumar",
+        "Nisha Kumari"
+      ],
+      "category": "cs.IR",
+      "published": "2026-12-13T00:03:06Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "AI visibility tools report how often ChatGPT, Claude or Gemini names a brand when buyers ask about its category, usually as a score that moves from week to week. Our earlier study, GEO at Scale (arXiv:2606.20065), measured 102,025 such answers from five AI engines and found global brands named in 73% of unbranded answers and niche brands in 11%. Here we ask how much of a visibility score is real. We tested Ranqo's own tracker on Claude in an experiment whose analysis was fixed before any answer came in: 2,016 answers to 96 buyer questions in 12 categories, each checked for its category's 30 brands (60,480 brand checks in all), under seven tracker setups over three days. About half of the variation in whether an answer names a brand comes from the brand itself (51.4%). Another 29.6% comes from how the brand fits the particular questions on the list, and the day of the run adds only 3.0%. ",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+      "url": "https://arxiv.org/abs/2612.20317v1",
+      "author": "Ori Amir",
+      "external_id": "2612.20317v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Ori Amir",
+        "Christian F. Hempelmann",
+        "Willibald Ruch"
+      ],
+      "category": "cs.CL",
+      "published": "2026-12-12T23:57:30Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "There is ongoing debate in the literature about the extent to which large language models (LLMs) understand verbal humour. Much prior work has relied on prompting LLMs to explain jokes or generate humorous content, yielding mixed evidence of comprehension versus surface-level pattern matching. We introduce a novel methodology that sidesteps explicit explanation: we assess whether LLMs' implicit similarity judgements between anchor jokes and systematic variants align with human judgements, using the General Theory of Verbal Humour (GTVH) framework (Attardo & Raskin, 1991). Models rated anchor-variant pairs (1-4 scale) across six Knowledge Resources (Language, Narrative Strategy, Target, Situation, Logical Mechanism, Script Opposition) in three joke families. We compared 13 frontier LLMs (from OpenAI, Anthropic, xAI, Google, Qwen) against two published human benchmarks: professional comedi",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "ReCoIL: Recognition-Control Inertia in Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.20316v1",
+      "author": "Wang Rui",
+      "external_id": "2612.20316v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Wang Rui"
+      ],
+      "category": "cs.CL",
+      "published": "2026-12-12T23:52:34Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Does a model act on what it recognises? In looped language models it often does not: the trace states that a premise is missing, then keeps computing toward an answer. We call this recognition-control inertia: as the trace repeats a direction it acquires a behavioural inertia, so every position on the prefix carries higher probability for continuing the commitment than for abstaining. Recognition stays local and surfaces early, while control is distributed across the accumulated prefix, so token-level divergence computed there degenerates into local agreement or a correction that decays along the chain. Looped models are the natural setting: a single set of weights generates the long traces inertia needs, and depth varies compute without touching parameters.   The same structure also makes the inertia actionable. Pre-Commitment Distillation (PCD) moves supervision ahead of the inertia: i",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "url": "https://arxiv.org/abs/2612.20313v1",
+      "author": "Zhengqing Yuan",
+      "external_id": "2612.20313v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Zhengqing Yuan",
+        "Jiahao Li",
+        "Qin Zhang"
+      ],
+      "category": "cs.CL",
+      "published": "2026-12-12T23:48:12Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-param",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "PPE: Pragmatic proofs of execution integrity",
+      "url": "https://arxiv.org/abs/2612.20312v1",
+      "author": "Yuxia Zhan",
+      "external_id": "2612.20312v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Yuxia Zhan",
+        "Zachary DeStefano",
+        "Michael Walfish"
+      ],
+      "category": "cs.CR",
+      "published": "2026-12-12T23:47:51Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Imagine that you want to prove that you used cloud infrastructure to run a particular intensive computation, on some input, which produced some output. Ideally you could produce a short certificate that anyone could check, without re-executing your computation. Although cryptographers and systems security researchers have considered related questions, we argue that there is no solution that works with today's clouds, supports computations that are large enough to require the resources of a whole machine, and makes proving convenient. We attempt to fill that void, with the design, implementation, and experimental evaluation of PPE. PPE assumes that a cloud provider is trusted because prior approaches often assume that too, despite rhetoric to the contrary. PPE composes vTPMs and existing OS security into a novel synthesis. Evaluation results demonstrate that PPE is compatible with today's",
+      "links": []
+    },
+    {
+      "source": "arxiv",
+      "title": "ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning",
+      "url": "https://arxiv.org/abs/2612.20311v1",
+      "author": "Jiahe Yan",
+      "external_id": "2612.20311v1",
+      "summary": null,
+      "why_read": null,
+      "authors": [
+        "Jiahe Yan"
+      ],
+      "category": "cs.DC",
+      "published": "2026-12-12T23:45:04Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Byzantine machine learning studies how to train accurate models when some workers may behave arbitrarily due to corrupted data, faults, or adversarial control. Despite substantial progress in algorithmic defenses, existing frameworks offer limited support for scalable and heterogeneous execution of Byzantine-resilient algorithms across realistic distributed training environments. We present ByzPy, a multi-backend actor system that unifies robust aggregation, adversarial attacks, and distributed training under a composable programming model. ByzPy introduces decentralized per-node scheduling, a heterogeneous actor pool, and unified communication channels to support parameter-server and peer-to-peer training across CPUs, GPUs, and remote machines. It further enables efficient intra-operator parallelism through chunking and shared-memory tensor exchange. Experiments demonstrate that ByzPy c",
+      "links": []
+    }
+  ]
+}
