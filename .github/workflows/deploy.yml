@@ -84,8 +84,26 @@ jobs:
       - name: Type check (ty)
         run: uv run ty check
 
+      - name: Cache Playwright browsers
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('uv.lock') }}
+          restore-keys: |
+            playwright-${{ runner.os }}-
+
       - name: Install Chromium for browser tests
-        run: uv run playwright install --with-deps chromium
+        # Browser downloads and the apt mirror used by --with-deps both flake
+        # occasionally (DNS/network); retry instead of failing the whole run.
+        run: |
+          for attempt in 1 2 3; do
+            if uv run playwright install --with-deps chromium; then
+              exit 0
+            fi
+            echo "playwright install failed (attempt ${attempt}/3); retrying in 10s..."
+            sleep 10
+          done
+          exit 1
 
       - name: Tests (unit and browser)
         run: uv run pytest
@@ -99,6 +117,7 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       contents: read
+      actions: read
       pages: write
       id-token: write
     env:
@@ -138,6 +157,26 @@ jobs:
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: site
+
+      - name: Wait for Pages artifact to be indexed
+        # deploy-pages lists artifacts via the API immediately after upload, but
+        # that listing is eventually consistent and intermittently returns zero
+        # artifacts for an otherwise-good run. Poll until it is visible before
+        # handing off to deploy-pages.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 30); do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?per_page=100" \
+                 --jq '.artifacts[] | select(.name=="github-pages") | .id' | grep -q .; then
+              echo "github-pages artifact is indexed."
+              exit 0
+            fi
+            echo "github-pages artifact not indexed yet (attempt ${attempt}/30); waiting..."
+            sleep 2
+          done
+          echo "::error::Timed out waiting for the github-pages artifact to be indexed."
+          exit 1
 
       - name: Deploy to GitHub Pages
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

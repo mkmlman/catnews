@@ -1300,6 +1300,7 @@ def test_deploy_workflow_shares_pages_env_with_validation():
     assert workflow["jobs"]["lint"]["permissions"] == {"contents": "read"}
     assert workflow["jobs"]["deploy"]["permissions"] == {
         "contents": "read",
+        "actions": "read",
         "pages": "write",
         "id-token": "write",
     }
