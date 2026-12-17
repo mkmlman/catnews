@@ -1,0 +1,29 @@
+{
+  "date": "2026-01-02",
+  "sources": {
+    "hn": {
+      "state": "ok",
+      "snapshot_date": "2026-01-02",
+      "checked_date": "2026-01-02",
+      "stories": 14
+    },
+    "github": {
+      "state": "ok",
+      "snapshot_date": "2026-01-02",
+      "checked_date": "2026-01-02",
+      "stories": 3
+    },
+    "simonw": {
+      "state": "ok",
+      "snapshot_date": "2026-01-02",
+      "checked_date": "2026-01-02",
+      "stories": 2
+    },
+    "arxiv": {
+      "state": "ok",
+      "snapshot_date": "2026-01-02",
+      "checked_date": "2026-01-02",
+      "stories": 2
+    }
+  }
+}

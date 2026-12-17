@@ -234,19 +234,22 @@ uv run python -m http.server 8080 --directory preview
 
 ### Automatic daily updates
 
-`.github/workflows/deploy.yml` runs on three triggers:
+`.github/workflows/deploy.yml` runs on four triggers:
 
 | Trigger | What happens |
 | --- | --- |
-| **Daily 07:00 UTC** (`schedule`) | `archive` fetches any source whose cadence is due, writes a fetch-status report, commits it to a `digest-*` branch, opens a PR, and auto-merges it into `main`; `lint` (ruff + ty + tests) runs in parallel. `deploy` runs once `lint` passes and fetches its own data before building, validating, and publishing |
-| **Push to `main`** | `archive` is skipped (data is already committed); `lint` (ruff + ty + tests) then `deploy` — fetches, builds, validates, and publishes |
+| **Pull request** (`pull_request`) | `lint` (ruff + ty + tests, with browser tests on a checked-in fixture dataset) only; `archive`, `deploy`, and failure reporting are skipped |
+| **Daily 07:00 UTC** (`schedule`) | `archive` fetches any source whose cadence is due, writes a fetch-status report, commits it to a `digest-<run>-<attempt>` branch, opens a PR, and auto-merges it into `main`; `lint` runs in parallel. `deploy` runs once `lint` passes and builds from the committed data |
+| **Push to `main`** | `archive` is skipped (data is already committed); `lint` (ruff + ty + tests) then `deploy` — builds, validates, and publishes |
 | **`workflow_dispatch`** | Full pipeline, same as the daily schedule |
 
-Each run: `scripts/fetch_digest.py` pulls the due sources' stories into `data/` as
-per-source snapshots, `scripts/build_site.py` renders `site/`, and `actions/deploy-pages`
-publishes to GitHub Pages.
+Only the `archive` job runs `scripts/fetch_digest.py`, pulling the due sources'
+stories into `data/` as per-source snapshots. `deploy` builds strictly from
+committed data via `scripts/build_site.py`, and `actions/deploy-pages` publishes
+`site/` to GitHub Pages. Production concurrency queues rather than cancels
+in-progress runs; PR runs supersede earlier runs of the same PR.
 
-The `deploy` job's fetcher runs cadence-aware (nothing is downloaded for sources
+The `archive` job's fetcher runs cadence-aware (nothing is downloaded for sources
 fetched within their window), and the static build mirrors the main API endpoints
 as files — e.g. `/api/sources` → `api/sources.json`. The dev server
 (`uvicorn app.main:app`) additionally serves live routes like
@@ -256,8 +259,9 @@ deduplicated search index (`api/search.json` plus per-year shards and the
 `api/search-index.json` directory), and `api/fetch-status.json` (the last
 build-time source health report). The dev server serves the same shard routes, so the
 browser's search loader behaves identically in both. Each deployment job has only the GitHub permissions it
-needs: archive can write digests and PRs, lint can read the repository, and deploy can
-publish Pages.
+needs: archive can write digests and PRs, lint can read the repository, deploy can
+publish Pages, and report can manage issues. Failed production runs open or update
+an issue named `CI failure: <workflow>`, which the next green run closes.
 
 **Search index scaling:** `api/search.json` grows ~50 records/day. The build emits
 per-year shards (`api/search-2026.json`) plus a tiny directory (`api/search-index.json`)

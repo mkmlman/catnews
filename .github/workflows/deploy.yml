@@ -1,6 +1,8 @@
 name: Build and Deploy to GitHub Pages
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
   schedule:
@@ -12,15 +14,18 @@ on:
 permissions: {}
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: true
+  # Queue production runs instead of cancelling mid-deploy/merge; PR runs only
+  # supersede earlier runs of the same PR.
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   archive:
-    # On push-triggered runs the digest is already committed, so only the
-    # scheduled/manual runs need to archive new digests.
-    if: github.event_name != 'push'
+    # Only scheduled/manual runs need to archive new digests. Push runs already
+    # have committed data and PR runs must not create digest PRs.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
     permissions:
       contents: write
       pull-requests: write
@@ -41,6 +46,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           git config user.name "catnews bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Stage snapshots first: fetch-status.json changes every run (new
@@ -53,16 +59,34 @@ jobs:
           fi
           git add data/fetch-status.json
           git commit -m "digest: $(date +%Y-%m-%d)"
-          branch="digest-${GITHUB_RUN_NUMBER}"
+          # Attempt suffix keeps workflow re-runs from colliding with a branch
+          # left behind by an earlier attempt.
+          branch="digest-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}"
+          echo "BRANCH=${branch}" >> "$GITHUB_ENV"
           git push origin "HEAD:refs/heads/${branch}"
           pr_url=$(gh pr create --base main --head "${branch}" \
             --title "digest: $(date +%Y-%m-%d)" \
             --body "Automated digest commit. Merged by CI.")
           echo "PR: ${pr_url}"
+          echo "PR_URL=${pr_url}" >> "$GITHUB_ENV"
           gh pr merge "${branch}" --squash --delete-branch
+
+      - name: Clean up branch/PR on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "${PR_URL:-}" ]; then
+            gh pr close "${PR_URL}" --delete-branch \
+              --comment "Automated cleanup after a failed run." || true
+          fi
+          if [ -n "${BRANCH:-}" ]; then
+            git push origin --delete "${BRANCH}" || true
+          fi
 
   lint:
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     permissions:
       contents: read
     steps:
@@ -111,10 +135,12 @@ jobs:
   deploy:
     # Sequenced after archive so the scheduled run doesn't double-fetch:
     # archive merges fresh snapshots first, deploy builds from them. On push
-    # runs archive is skipped, so deploy proceeds once lint passes.
+    # runs archive is skipped, so deploy proceeds once lint passes. PR runs
+    # only lint and must never deploy.
     needs: [lint, archive]
-    if: ${{ always() && needs.lint.result == 'success' && (needs.archive.result == 'success' || needs.archive.result == 'skipped') }}
+    if: ${{ always() && github.event_name != 'pull_request' && needs.lint.result == 'success' && (needs.archive.result == 'success' || needs.archive.result == 'skipped') }}
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     permissions:
       contents: read
       actions: read
@@ -137,15 +163,13 @@ jobs:
 
       - name: Update to latest main (archive may have merged)
         # Scheduled runs start at the schedule SHA; archive merges fresh
-        # snapshots in parallel. Pull so deploy builds committed data
-        # instead of refetching the same sources and risking divergence.
+        # snapshots in parallel. Pull so deploy builds committed data only —
+        # it does not fetch sources itself, keeping deploys deterministic and
+        # free of upstream outages/invalid feeds.
         run: |
           git fetch origin main
           git checkout main 2>/dev/null || git checkout -B main origin/main
           git pull --ff-only origin main || true
-
-      - name: Fetch today's digest
-        run: uv run python scripts/fetch_digest.py
 
       - name: Build static site
         run: uv run python scripts/build_site.py --base-path "$BASE_PATH" --base-url "$BASE_URL"
@@ -201,3 +225,42 @@ jobs:
           curl --fail --silent --show-error --location \
             "${SITE_URL}/feed.rss" | python -c \
             'import sys; assert "<rss" in sys.stdin.read()'
+
+  report:
+    # Surface production/scheduled failures as a tracked issue and close it on
+    # the next green run, so failures aren't silent. PR runs are skipped: a
+    # failing check is already visible on the PR.
+    needs: [archive, lint, deploy]
+    if: ${{ always() && !cancelled() && github.event_name != 'pull_request' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    env:
+      ARCHIVE_RESULT: ${{ needs.archive.result }}
+      LINT_RESULT: ${{ needs.lint.result }}
+      DEPLOY_RESULT: ${{ needs.deploy.result }}
+    steps:
+      - name: Update CI failure issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -uo pipefail
+          title="CI failure: ${GITHUB_WORKFLOW}"
+          run_url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          number=$(gh issue list --state open --json number,title \
+            --jq ".[] | select(.title==\"${title}\") | .number" | head -n1)
+          if [ "${LINT_RESULT}" = failure ] || [ "${ARCHIVE_RESULT}" = failure ] || [ "${DEPLOY_RESULT}" = failure ]; then
+            body=$(printf 'Workflow **%s** failed on `%s` (%s).\n\nRun: %s\n' \
+              "${GITHUB_WORKFLOW}" "${GITHUB_REF_NAME}" "${GITHUB_EVENT_NAME}" "${run_url}")
+            if [ -n "${number}" ]; then
+              gh issue comment "${number}" --body "${body}"
+            else
+              gh issue create --title "${title}" --body "${body}"
+            fi
+          elif [ -n "${number}" ]; then
+            gh issue close "${number}" --comment "Latest run succeeded — closing. ${run_url}"
+          else
+            echo "No open CI failure issue."
+          fi

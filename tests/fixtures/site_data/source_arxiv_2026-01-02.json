@@ -1,0 +1,33 @@
+{
+  "source": "arxiv",
+  "date": "2026-01-02",
+  "stories": [
+    {
+      "source": "arxiv",
+      "title": "A Paper on Python Tools",
+      "url": "https://arxiv.org/abs/2601.00001",
+      "author": "Ana Researcher",
+      "authors": [
+        "Ana Researcher",
+        "Bo Researcher"
+      ],
+      "external_id": "2601.00001",
+      "category": "cs.LG",
+      "published": "2026-01-02T06:00:00Z",
+      "snippet": "We study Python tooling."
+    },
+    {
+      "source": "arxiv",
+      "title": "Another Paper",
+      "url": "https://arxiv.org/abs/2601.00002",
+      "author": "Cy Researcher",
+      "authors": [
+        "Cy Researcher"
+      ],
+      "external_id": "2601.00002",
+      "category": "cs.CL",
+      "published": "2026-01-02T05:00:00Z",
+      "snippet": "A second sample paper."
+    }
+  ]
+}

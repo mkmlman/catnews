@@ -21,3 +21,14 @@ clone, fork, and open PRs.
 - The workflow commit step is gated with `if: github.event_name != 'push'` so the
   PR merge's own push-triggered run doesn't re-commit (prevents infinite loops).
 - Wiki is disabled; Issues and forking remain enabled.
+- PRs run the `lint` job via the `pull_request` trigger. **Do not add required
+  status checks to the `protect main` ruleset**: digest/linkcheck PRs are created
+  with `GITHUB_TOKEN`, and its events don't trigger workflows, while the Actions
+  bot can't be a ruleset bypass actor — a required check would block those
+  auto-merges forever. Merge green PRs (including Dependabot's) manually.
+- Automated PR branches include the run number and attempt
+  (`digest-<run>-<attempt>`, `linkcheck-<run>-<attempt>`) so workflow re-runs
+  don't collide, and a failure step closes the PR and deletes the branch.
+- Every job has `timeout-minutes`; production concurrency queues runs instead of
+  cancelling them mid-deploy/merge. Failed production runs open/update an issue
+  named `CI failure: <workflow>`, closed by the next green run.

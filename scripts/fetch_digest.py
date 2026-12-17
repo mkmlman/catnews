@@ -23,6 +23,7 @@ from app.config import (
 from app.fetchers import get_fetcher
 from app.models import SourceSnapshot, Story
 from app.store import (
+    dedupe_stories,
     last_checked,
     last_fetched,
     load_latest_snapshot,
@@ -92,7 +93,7 @@ async def fetch_one(
         raise RuntimeError(str(exc)) from exc
     for attempt in range(1, FETCH_ATTEMPTS + 1):
         try:
-            stories = (await fn(client))[:limit]
+            stories = dedupe_stories(await fn(client))[:limit]
             if apply_curation_overrides:
                 stories = apply_curation(stories, load_curation(day, data_dir))
             return SourceSnapshot(source=source, date=day, stories=stories)

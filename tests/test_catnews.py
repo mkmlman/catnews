@@ -24,6 +24,7 @@ from app.store import (
     arxiv_category_counts,
     combined_digest,
     days_archiving,
+    dedupe_stories,
     fetch_health,
     fetch_status,
     latest_stories_by_source,
@@ -494,6 +495,47 @@ def test_fetch_one_retries_transient_http_errors(monkeypatch, tmp_path):
     )
     assert calls == 3
     assert snapshot.stories[0].title == "Recovered"
+
+
+def test_dedupe_stories_keeps_first_per_identity():
+    stories = [
+        Story(source="simonw", title="Main", url="https://a", external_id="same"),
+        Story(source="simonw", title="Dup", url="https://a", external_id="same"),
+        Story(source="simonw", title="Other", url="https://b"),
+    ]
+    kept = dedupe_stories(stories)
+    assert [s.title for s in kept] == ["Main", "Other"]
+
+
+def test_fetch_one_dedupes_before_applying_limit(monkeypatch, tmp_path):
+    from scripts import fetch_digest
+
+    async def feed(_client):
+        return [
+            Story(source="hn", title="A", url="https://a", external_id="1"),
+            Story(source="hn", title="A again", url="https://a", external_id="1"),
+            Story(source="hn", title="B", url="https://b", external_id="2"),
+            Story(source="hn", title="C", url="https://c", external_id="3"),
+        ]
+
+    monkeypatch.setattr(fetch_digest, "get_fetcher", lambda _cfg: feed)
+    snapshot = asyncio.run(
+        fetch_digest.fetch_one(None, "hn", 2, date(2026, 8, 2), tmp_path)
+    )
+    assert [s.title for s in snapshot.stories] == ["A", "B"]
+
+
+def test_unseen_stories_dedupes_within_snapshot(tmp_path):
+    snapshot = SourceSnapshot(
+        source="simonw",
+        date=date(2026, 8, 17),
+        stories=[
+            Story(source="simonw", title="First", url="https://a", external_id="a"),
+            Story(source="simonw", title="Dup", url="https://a", external_id="a"),
+            Story(source="simonw", title="Other", url="https://b"),
+        ],
+    )
+    assert [s.title for s in unseen_stories(snapshot, tmp_path)] == ["First", "Other"]
 
 
 def test_unseen_stories_filters_prior_snapshots(tmp_path):
@@ -1338,6 +1380,79 @@ def test_deploy_workflow_shares_pages_env_with_validation():
         "pages": "write",
         "id-token": "write",
     }
+    triggers = workflow.get("on", workflow.get(True))
+    assert "pull_request" in triggers
+    assert workflow["concurrency"]["group"] == (
+        "${{ github.workflow }}-${{ github.ref }}"
+    )
+    assert "pull_request" in workflow["concurrency"]["cancel-in-progress"]
+    for job in ("archive", "lint", "deploy", "report"):
+        assert workflow["jobs"][job]["timeout-minutes"] > 0
+    # PR runs lint only; archive and deploy must never run for a PR.
+    assert "pull_request" not in workflow["jobs"]["archive"]["if"]
+    assert "pull_request" in workflow["jobs"]["deploy"]["if"]
+    assert "pull_request" in workflow["jobs"]["report"]["if"]
+    assert workflow["jobs"]["report"]["permissions"] == {"issues": "write"}
+    # Deploys build committed data only; fetching belongs to the archive job.
+    assert not any(
+        step.get("name") == "Fetch today's digest" for step in deploy["steps"]
+    )
+    archive_run = next(
+        step
+        for step in workflow["jobs"]["archive"]["steps"]
+        if step.get("name") == "Commit new digests via PR"
+    )
+    assert "GITHUB_RUN_ATTEMPT" in archive_run["run"]
+    assert any(
+        step.get("name") == "Clean up branch/PR on failure"
+        for step in workflow["jobs"]["archive"]["steps"]
+    )
+
+
+def test_linkcheck_workflow_has_bounded_jobs_and_failure_reporting():
+    import yaml
+
+    workflow = yaml.safe_load(
+        (
+            Path(__file__).resolve().parent.parent
+            / ".github"
+            / "workflows"
+            / "linkcheck.yml"
+        ).read_text()
+    )
+    assert workflow["concurrency"]["cancel-in-progress"] is False
+    for job in ("linkcheck", "report"):
+        assert workflow["jobs"][job]["timeout-minutes"] > 0
+    assert workflow["jobs"]["report"]["permissions"] == {"issues": "write"}
+    assert workflow["jobs"]["report"]["needs"] == ["linkcheck"]
+    linkcheck_run = next(
+        step
+        for step in workflow["jobs"]["linkcheck"]["steps"]
+        if step.get("name") == "Commit link-rot report via PR"
+    )
+    assert "GITHUB_RUN_ATTEMPT" in linkcheck_run["run"]
+    assert any(
+        step.get("name") == "Clean up branch/PR on failure"
+        for step in workflow["jobs"]["linkcheck"]["steps"]
+    )
+
+
+def test_browser_fixture_site_builds_and_validates(tmp_path):
+    import argparse
+
+    from scripts.build_site import build_site
+    from scripts.check_site import check_site
+
+    fixture = Path(__file__).resolve().parent / "fixtures" / "site_data"
+    out = tmp_path / "site"
+    build_site(
+        fixture,
+        out,
+        "",
+        "http://127.0.0.1",
+        args=argparse.Namespace(no_minify=True),
+    )
+    assert check_site(out, "", "http://127.0.0.1") == []
 
 
 def test_index_page_has_app_js_and_search(client, tmp_path):

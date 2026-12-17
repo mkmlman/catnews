@@ -15,6 +15,9 @@ from axe_playwright_python.sync_playwright import Axe
 from playwright.sync_api import Browser, Page, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
+# Small checked-in dataset so browser tests don't depend on today's live
+# digest data (counts, duplicates, and search terms stay stable).
+FIXTURE_DATA = ROOT / "tests" / "fixtures" / "site_data"
 
 
 @pytest.fixture(scope="session")
@@ -24,6 +27,8 @@ def site_url(tmp_path_factory: pytest.TempPathFactory) -> Iterator[str]:
         [
             sys.executable,
             str(ROOT / "scripts" / "build_site.py"),
+            "--data-dir",
+            str(FIXTURE_DATA),
             "--out",
             str(site_dir),
             "--base-path",

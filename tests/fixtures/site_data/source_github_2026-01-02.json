@@ -1,0 +1,33 @@
+{
+  "source": "github",
+  "date": "2026-01-02",
+  "stories": [
+    {
+      "source": "github",
+      "title": "example/shared-repo",
+      "url": "https://github.com/example/shared-repo",
+      "author": "example",
+      "external_id": "example/shared-repo",
+      "published": "2026-01-02T09:00:00Z",
+      "snippet": "A Python toolkit for demos."
+    },
+    {
+      "source": "github",
+      "title": "example/other-repo",
+      "url": "https://github.com/example/other-repo",
+      "author": "example",
+      "external_id": "example/other-repo",
+      "published": "2026-01-02T08:30:00Z",
+      "snippet": "Another trending project."
+    },
+    {
+      "source": "github",
+      "title": "example/third-repo",
+      "url": "https://github.com/example/third-repo",
+      "author": "example",
+      "external_id": "example/third-repo",
+      "published": "2026-01-02T08:00:00Z",
+      "snippet": "A third trending project."
+    }
+  ]
+}

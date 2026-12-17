@@ -98,6 +98,25 @@ def save_snapshot(snapshot: SourceSnapshot, data_dir: Path) -> Path:
     return path
 
 
+def dedupe_stories(stories: list[Story]) -> list[Story]:
+    """Keep the first story per archive identity (external_id or url).
+
+    Every downstream key (archive dedupe, digest cards, RSS guid, search
+    records) treats ``external_id or url`` as a story's identity. Enforcing it
+    here keeps feeds that repeat an id/url from producing duplicate cards and
+    duplicate RSS guids.
+    """
+    seen: set[str] = set()
+    unique: list[Story] = []
+    for story in stories:
+        key = story.external_id or story.url
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(story)
+    return unique
+
+
 def unseen_stories(snapshot: SourceSnapshot, data_dir: Path) -> list[Story]:
     """Stories not already archived for this source (keyed on external_id/url).
 
@@ -115,8 +134,11 @@ def unseen_stories(snapshot: SourceSnapshot, data_dir: Path) -> list[Story]:
                 same_day = prior.stories
                 continue
             archived.update(s.external_id or s.url for s in prior.stories)
-    fresh = [s for s in snapshot.stories if (s.external_id or s.url) not in archived]
+    fresh = dedupe_stories(
+        [s for s in snapshot.stories if (s.external_id or s.url) not in archived]
+    )
     # Preserve an existing same-day edition and append newly observed stories.
+    same_day = dedupe_stories(same_day)
     same_day_ids = {s.external_id or s.url for s in same_day}
     return same_day + [s for s in fresh if (s.external_id or s.url) not in same_day_ids]
 

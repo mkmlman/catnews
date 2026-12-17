@@ -1,0 +1,24 @@
+{
+  "source": "simonw",
+  "date": "2026-01-02",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Building with Python",
+      "url": "https://simonwillison.net/2026/Jan/2/python-build/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Jan/2/python-build/",
+      "published": "2026-01-02T08:00:00Z",
+      "snippet": "Notes from building a small Python tool."
+    },
+    {
+      "source": "simonw",
+      "title": "Links worth reading",
+      "url": "https://simonwillison.net/2026/Jan/2/links/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Jan/2/links/",
+      "published": "2026-01-02T07:00:00Z",
+      "snippet": "A short link roundup."
+    }
+  ]
+}
