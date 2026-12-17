@@ -331,6 +331,40 @@ def test_fetch_rss_extracts_links_and_author_from_atom_summary():
     assert stories[0].links[1].site == "arxiv.org"
 
 
+def test_fetch_rss_dedupes_entries_sharing_id_or_url():
+    import asyncio
+
+    from app.fetchers.rss import fetch_rss
+
+    feed_xml = (
+        "<?xml version='1.0' encoding='utf-8'?>"
+        "<feed xmlns='http://www.w3.org/2005/Atom'>"
+        "<entry><title>Main post</title>"
+        "<id>https://example.com/post</id>"
+        "<link href='https://example.com/post'/>"
+        "<published>2026-12-16T23:54:15+00:00</published></entry>"
+        "<entry><title>Release note</title>"
+        "<id>https://example.com/post</id>"
+        "<link href='https://example.com/post'/>"
+        "<published>2026-12-16T22:37:40+00:00</published></entry>"
+        "<entry><title>Other post</title>"
+        "<id>https://example.com/other</id>"
+        "<link href='https://example.com/other'/></entry>"
+        "</feed>"
+    )
+
+    class FakeClient:
+        async def get(self, url, timeout=None):
+            response = SimpleNamespace(content=feed_xml.encode())
+            response.raise_for_status = lambda: None
+            return response
+
+    stories = asyncio.run(
+        fetch_rss(FakeClient(), "https://example.com/feed", "example")
+    )
+    assert [s.title for s in stories] == ["Main post", "Other post"]
+
+
 def test_story_markdown_and_why_read():
     story = Story(
         source="hn",

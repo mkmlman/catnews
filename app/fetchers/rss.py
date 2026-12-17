@@ -191,11 +191,19 @@ async def fetch_rss(
     feed_author = parsed.feed.get("author")
     self_host = urlparse(url).netloc.lower()
     stories: list[Story] = []
+    seen: set[str] = set()
     for entry in parsed.entries:
         story = parse_entry(
             entry, source, url_filter=url_filter, feed_author=feed_author
         )
         if story:
+            # Feeds occasionally repeat the same id/url across entries (e.g. a
+            # post plus a short release note); keep only the first occurrence
+            # so archive keys and RSS GUIDs stay unique.
+            key = story.external_id or story.url
+            if key in seen:
+                continue
+            seen.add(key)
             story.links = _entry_links(entry, extract_links, self_host=self_host)
             stories.append(story)
     return stories
