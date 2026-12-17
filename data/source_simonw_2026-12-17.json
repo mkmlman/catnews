@@ -1,0 +1,118 @@
+{
+  "source": "simonw",
+  "date": "2026-12-17",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-16T23:54:15Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+      "links": [
+        {
+          "title": "Datasette Enrichments (Datasette Advent Day 16)",
+          "url": "https://www.youtube.com/watch?v=WpLscCvXOCg",
+          "site": "youtube.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-16T22:17:40Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "links": [
+        {
+          "title": "xkcd 3338: Internet Friends",
+          "url": "https://xkcd.com/3338/",
+          "site": "xkcd.com"
+        },
+        {
+          "title": "Lobste.rs",
+          "url": "https://lobste.rs/s/zxir67/internet_friends",
+          "site": "lobste.rs"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-16T16:35:00Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a large number of pelican patients right now, and would appreciate your financial support . Tags: wildlife",
+      "links": [
+        {
+          "title": "A Tough Winter for Brown Pelicans Amid an Already Difficult Year",
+          "url": "https://www.birdrescue.org/a-tough-winter-for-seabirds/",
+          "site": "birdrescue.org"
+        },
+        {
+          "title": "appreciate your financial support",
+          "url": "https://www.birdrescue.org/donate/",
+          "site": "birdrescue.org"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-16T05:30:37Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible \"edit\" button or not. Datasette core now marks permission checks as \"used\" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new",
+      "links": [
+        {
+          "title": "datasette 1.0a49",
+          "url": "https://github.com/simonw/datasette/releases/tag/1.0a49",
+          "site": "github.com"
+        },
+        {
+          "title": "try that out here",
+          "url": "https://latest.datasette.io/-/api",
+          "site": "latest.datasette.io"
+        },
+        {
+          "title": "request_permission_checks()",
+          "url": "https://docs.datasette.io/en/latest/plugin_hooks.html#request-permission-checks-datasette-request-checks-status-code",
+          "site": "docs.datasette.io"
+        }
+      ]
+    }
+  ]
+}
