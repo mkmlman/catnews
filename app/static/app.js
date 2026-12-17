@@ -779,10 +779,13 @@
      Story cards: read/saved state
      ------------------------------------------------------------- */
   var cards = Array.from(document.querySelectorAll(".story"));
-  var cardByUrl = new Map();
+  var cardsByUrl = new Map();
   cards.forEach(function (card) {
     var url = card.getAttribute("data-url");
-    if (url) cardByUrl.set(url, card);
+    if (!url) return;
+    var list = cardsByUrl.get(url);
+    if (list) list.push(card);
+    else cardsByUrl.set(url, [card]);
   });
 
   function paintCard(card, url) {
@@ -800,6 +803,15 @@
     }
   }
 
+  /* A story URL can appear under more than one source (e.g. an HN post that
+     is also a GitHub repo); state is keyed by URL, so paint every card. */
+  function paintCardsForUrl(url) {
+    var list = cardsByUrl.get(url) || [];
+    list.forEach(function (card) {
+      paintCard(card, url);
+    });
+  }
+
   function collectCardMeta(card) {
     var link = card.querySelector(".story-title a, .story-link");
     var by = card.querySelector(".story-by");
@@ -812,8 +824,7 @@
     return meta;
   }
 
-  function toggleSaved(url) {
-    var card = cardByUrl.get(url);
+  function toggleSaved(url, card) {
     var prevFocus = document.activeElement;
     if (saved.has(url)) {
       saved.delete(url);
@@ -824,7 +835,7 @@
     }
     saveSet(SAVED_KEY, saved);
     saveObject(SAVED_META_KEY, savedMeta);
-    paintCard(card, url);
+    paintCardsForUrl(url);
     /* Saved-only is a live view: removing the current card should remove it
        immediately instead of leaving a stale result on screen. */
     applyFilters();
@@ -839,7 +850,7 @@
     if (read.has(url)) read.delete(url);
     else read.add(url);
     saveSet(READ_KEY, read);
-    paintCard(cardByUrl.get(url), url);
+    paintCardsForUrl(url);
     applyFilters();
     updateCounts();
   }
@@ -858,7 +869,7 @@
     btn.addEventListener("click", function (e) {
       e.preventDefault();
       e.stopPropagation();
-      toggleSaved(url);
+      toggleSaved(url, card);
     });
     var top = card.querySelector(".story-top");
     if (top) {
@@ -894,7 +905,7 @@
         if (!read.has(url)) {
           read.add(url);
           saveSet(READ_KEY, read);
-          paintCard(card, url);
+          paintCardsForUrl(url);
           applyFilters();
           updateCounts();
         }
@@ -1380,7 +1391,7 @@
       var sCard = list[selectedIndex];
       if (sCard && sCard.getAttribute("data-url")) {
         event.preventDefault();
-        toggleSaved(sCard.getAttribute("data-url"));
+        toggleSaved(sCard.getAttribute("data-url"), sCard);
       }
     } else if (event.key === "m") {
       var mCard = list[selectedIndex];
