@@ -3,6 +3,12 @@ name: Build and Deploy to GitHub Pages
 on:
   pull_request:
     branches: [main]
+    # Automated digest/linkcheck PRs only touch data/ snapshots. They are
+    # created by GITHUB_TOKEN and merged immediately, so a pull_request run for
+    # them is pointless and GitHub parks it as `action_required` (no jobs),
+    # which looks like a failed workflow. Code/docs PRs still run lint.
+    paths-ignore:
+      - "data/**"
   push:
     branches: [main]
   schedule:

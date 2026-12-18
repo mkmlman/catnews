@@ -238,7 +238,7 @@ uv run python -m http.server 8080 --directory preview
 
 | Trigger | What happens |
 | --- | --- |
-| **Pull request** (`pull_request`) | `lint` (ruff + ty + tests, with browser tests on a checked-in fixture dataset) only; `archive`, `deploy`, and failure reporting are skipped |
+| **Pull request** (`pull_request`, code/docs only) | `lint` (ruff + ty + tests, with browser tests on a checked-in fixture dataset) only; `archive`, `deploy`, and failure reporting are skipped. PRs that only touch `data/**` (the bot's digest/linkcheck snapshots) skip the workflow entirely |
 | **Daily 07:00 UTC** (`schedule`) | `archive` fetches any source whose cadence is due, writes a fetch-status report, commits it to a `digest-<run>-<attempt>` branch, opens a PR, and auto-merges it into `main`; `lint` runs in parallel. `deploy` runs once `lint` passes and builds from the committed data |
 | **Push to `main`** | `archive` is skipped (data is already committed); `lint` (ruff + ty + tests) then `deploy` — builds, validates, and publishes |
 | **`workflow_dispatch`** | Full pipeline, same as the daily schedule |

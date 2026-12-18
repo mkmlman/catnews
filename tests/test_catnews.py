@@ -1382,6 +1382,8 @@ def test_deploy_workflow_shares_pages_env_with_validation():
     }
     triggers = workflow.get("on", workflow.get(True))
     assert "pull_request" in triggers
+    # Data-only automation PRs (digest/linkcheck) must not trigger a run.
+    assert triggers["pull_request"]["paths-ignore"] == ["data/**"]
     assert workflow["concurrency"]["group"] == (
         "${{ github.workflow }}-${{ github.ref }}"
     )
