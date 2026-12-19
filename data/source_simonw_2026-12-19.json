@@ -1,0 +1,146 @@
+{
+  "source": "simonw",
+  "date": "2026-12-19",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-18T21:31:00Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+      "links": [
+        {
+          "title": "Search open data portals and import data into Datasette (Dataset",
+          "url": "https://datasette.io/videos/day-18-search-open-data-portals",
+          "site": "datasette.io"
+        },
+        {
+          "title": "datasette-import-from-url",
+          "url": "https://github.com/datasette/datasette-import-from-url",
+          "site": "github.com"
+        },
+        {
+          "title": "datasette-open-data-search",
+          "url": "https://github.com/datasette/datasette-open-data-search",
+          "site": "github.com"
+        },
+        {
+          "title": "Socrata",
+          "url": "https://en.wikipedia.org/wiki/Socrata",
+          "site": "en.wikipedia.org"
+        },
+        {
+          "title": "directly in Datasette Lite",
+          "url": "https://lite.datasette.io/?install=datasette-open-data-search&root=1&data=1#/-/open-data",
+          "site": "lite.datasette.io"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-18T19:58:31Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "links": [
+        {
+          "title": "datasette-import-from-url 0.1a1",
+          "url": "https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-18T19:54:46Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "links": [
+        {
+          "title": "datasette-open-data-search 0.1a0",
+          "url": "https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-18T17:30:39Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+      "links": [
+        {
+          "title": "ijson-pyodide 3.6.0.post1",
+          "url": "https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1",
+          "site": "github.com"
+        },
+        {
+          "title": "ijson",
+          "url": "https://github.com/ICRAR/ijson",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-18T15:33:37Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+      "links": [
+        {
+          "title": "datasette-unsafe-root-for-all 0.1a0",
+          "url": "https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0",
+          "site": "github.com"
+        }
+      ]
+    }
+  ]
+}
