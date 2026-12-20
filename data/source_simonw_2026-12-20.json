@@ -1,0 +1,67 @@
+{
+  "source": "simonw",
+  "date": "2026-12-20",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-19T23:56:01Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "links": [
+        {
+          "title": "How datasette.io (and the Datasette advent calendar) are built o",
+          "url": "https://datasette.io/videos/day-19-how-datasette-io-works",
+          "site": "datasette.io"
+        },
+        {
+          "title": "datasette.io",
+          "url": "https://datasette.io/",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Advent calendar",
+          "url": "https://datasette.io/advent",
+          "site": "datasette.io"
+        },
+        {
+          "title": "simonw/datasette.io",
+          "url": "https://github.com/simonw/datasette.io",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-19T21:53:24Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+      "links": [
+        {
+          "title": "Maciej Cegłowski",
+          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+          "site": "idlewords.com"
+        }
+      ]
+    }
+  ]
+}
