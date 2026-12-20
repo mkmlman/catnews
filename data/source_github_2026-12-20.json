@@ -1,0 +1,57 @@
+{
+  "source": "github",
+  "date": "2026-12-20",
+  "stories": [
+    {
+      "source": "github",
+      "title": "mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "url": "https://github.com/the-shop/mitnc",
+      "author": "the-shop",
+      "external_id": "the-shop/mitnc",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-19T13:24:49Z",
+      "score": 7687,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "bob — 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "author": "Bndrwe",
+      "external_id": "Bndrwe/bob",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-18T20:56:48Z",
+      "score": 1992,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "swarmholler — Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access…",
+      "url": "https://github.com/emberian/swarmholler",
+      "author": "emberian",
+      "external_id": "emberian/swarmholler",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-16T21:24:57Z",
+      "score": 1706,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "links": []
+    }
+  ]
+}

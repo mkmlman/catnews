@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "sources": {
     "hn": {
       "state": "ok",
-      "snapshot_date": "2026-12-19",
-      "checked_date": "2026-12-19",
+      "snapshot_date": "2026-12-20",
+      "checked_date": "2026-12-20",
       "stories": 25
     },
     "github": {
       "state": "ok",
-      "snapshot_date": "2026-12-19",
-      "checked_date": "2026-12-19",
+      "snapshot_date": "2026-12-20",
+      "checked_date": "2026-12-20",
       "stories": 15
     },
     "simonw": {
       "state": "ok",
-      "snapshot_date": "2026-12-19",
-      "checked_date": "2026-12-19",
+      "snapshot_date": "2026-12-20",
+      "checked_date": "2026-12-20",
       "stories": 20
     },
     "arxiv": {
