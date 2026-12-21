@@ -1,0 +1,54 @@
+{
+  "source": "simonw",
+  "date": "2026-12-21",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-20T22:50:17Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+      "links": [
+        {
+          "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+          "url": "https://datasette.io/videos/day-20-datasette-lite-web-component",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Datasette Lite",
+          "url": "https://lite.datasette.io/",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "this previous video",
+          "url": "https://datasette.io/videos/day-4-datasette-lite",
+          "site": "datasette.io"
+        },
+        {
+          "title": "datasette-lite npm package",
+          "url": "https://www.npmjs.com/package/datasette-lite",
+          "site": "npmjs.com"
+        },
+        {
+          "title": "Datasette Lite Web Component configuration tool",
+          "url": "https://lite.datasette.io/npm/",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "UNPKG",
+          "url": "https://unpkg.com",
+          "site": "unpkg.com"
+        }
+      ]
+    }
+  ]
+}

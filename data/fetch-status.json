@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sources": {
     "hn": {
       "state": "ok",
-      "snapshot_date": "2026-12-20",
-      "checked_date": "2026-12-20",
+      "snapshot_date": "2026-12-21",
+      "checked_date": "2026-12-21",
       "stories": 25
     },
     "github": {
-      "state": "ok",
+      "state": "stale",
       "snapshot_date": "2026-12-20",
       "checked_date": "2026-12-20",
-      "stories": 15
+      "stories": 3,
+      "error": "Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=created%3A%3E2026-12-14&sort=stars&order=desc&per_page=40'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "simonw": {
       "state": "ok",
-      "snapshot_date": "2026-12-20",
-      "checked_date": "2026-12-20",
+      "snapshot_date": "2026-12-21",
+      "checked_date": "2026-12-21",
       "stories": 20
     },
     "arxiv": {
