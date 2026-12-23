@@ -1,0 +1,209 @@
+{
+  "source": "simonw",
+  "date": "2026-12-23",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-23T10:29:47Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+      "links": [
+        {
+          "title": "100%",
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "site": "youtube.com"
+        },
+        {
+          "title": "Boris Cherny",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "site": "borischerny.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-22T23:58:27Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+      "links": [
+        {
+          "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Dataset",
+          "url": "https://datasette.io/videos/day-22-opentelemetry-traces",
+          "site": "datasette.io"
+        },
+        {
+          "title": "OpenTelemetry support to Datasette",
+          "url": "https://docs.datasette.io/en/latest/internals.html#opentelemetry",
+          "site": "docs.datasette.io"
+        },
+        {
+          "title": "today's Datasette Advent video",
+          "url": "https://www.youtube.com/watch?v=37mhB09h6E4",
+          "site": "youtube.com"
+        },
+        {
+          "title": "datasette-otel-viewer",
+          "url": "https://github.com/datasette/datasette-otel-viewer",
+          "site": "github.com"
+        },
+        {
+          "title": "datasette-otel-otlp-exporter",
+          "url": "https://github.com/datasette/datasette-otel-otlp-exporter",
+          "site": "github.com"
+        },
+        {
+          "title": "datasette-otel-file-exporter",
+          "url": "https://github.com/datasette/datasette-otel-file-exporter",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-22T23:57:20Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "links": [
+        {
+          "title": "datasette-export-database 0.3a3",
+          "url": "https://github.com/datasette/datasette-export-database/releases/tag/0.3a3",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-22T23:53:09Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "links": [
+        {
+          "title": "llm-anthropic 0.32",
+          "url": "https://github.com/simonw/llm-anthropic/releases/tag/0.32",
+          "site": "github.com"
+        },
+        {
+          "title": "#110",
+          "url": "https://github.com/simonw/llm-anthropic/issue/110",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-22T23:49:26Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+      "links": [
+        {
+          "title": "asgi-gzip 0.4",
+          "url": "https://github.com/simonw/asgi-gzip/releases/tag/0.4",
+          "site": "github.com"
+        },
+        {
+          "title": "asgi-gzip",
+          "url": "https://github.com/simonw/asgi-gzip",
+          "site": "github.com"
+        },
+        {
+          "title": "Starlette's most recent implementation",
+          "url": "https://github.com/simonw/asgi-gzip/issues/9",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-21T04:55:00Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. You need protection against maliciously large responses, or tarpit URLs that tie up your client by trickling back content at a deliberately slow speed. You need to watch out for DNS rebinding attacks , where you resolve DNS from an attacker's server which then switches the response to something malicious in between your initial check and your final response. I went looking for a Python library for this and found safehttpx , recently reworked on top of httpx2 by Gradio. Here's a research report wh",
+      "links": [
+        {
+          "title": "Fetching and streaming user-provided URLs with safehttpx",
+          "url": "https://github.com/simonw/research/tree/main/safehttpx-evaluation#readme",
+          "site": "github.com"
+        },
+        {
+          "title": "Server-side request forgery",
+          "url": "https://en.wikipedia.org/wiki/Server-side_request_forgery",
+          "site": "en.wikipedia.org"
+        },
+        {
+          "title": "DNS rebinding attacks",
+          "url": "https://en.wikipedia.org/wiki/DNS_rebinding",
+          "site": "en.wikipedia.org"
+        },
+        {
+          "title": "safehttpx",
+          "url": "https://github.com/gradio-app/safehttpx",
+          "site": "github.com"
+        },
+        {
+          "title": "httpx2",
+          "url": "https://github.com/pydantic/httpx2",
+          "site": "github.com"
+        }
+      ]
+    }
+  ]
+}
