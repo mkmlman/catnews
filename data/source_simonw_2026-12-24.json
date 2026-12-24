@@ -1,0 +1,49 @@
+{
+  "source": "simonw",
+  "date": "2026-12-24",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-23T23:55:15Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent",
+      "links": [
+        {
+          "title": "Datasette Edit (Datasette Advent Day 23)",
+          "url": "https://datasette.io/videos/day-23-datasette-edit",
+          "site": "datasette.io"
+        },
+        {
+          "title": "edit.datasette.io",
+          "url": "https://edit.datasette.io/",
+          "site": "edit.datasette.io"
+        },
+        {
+          "title": "Datasette Lite",
+          "url": "https://lite.datasette.io/",
+          "site": "lite.datasette.io"
+        },
+        {
+          "title": "Datasette Agent",
+          "url": "https://agent.datasette.io/",
+          "site": "agent.datasette.io"
+        },
+        {
+          "title": "OpenRouter",
+          "url": "https://openrouter.ai/",
+          "site": "openrouter.ai"
+        }
+      ]
+    }
+  ]
+}
