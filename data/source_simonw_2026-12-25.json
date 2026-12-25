@@ -1,0 +1,77 @@
+{
+  "source": "simonw",
+  "date": "2026-12-25",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-25T11:31:54Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "links": [
+        {
+          "title": "How I build and release Datasette plugins (Datasette Advent Day",
+          "url": "https://datasette.io/videos/day-25-building-datasette-plugins",
+          "site": "datasette.io"
+        },
+        {
+          "title": "datasette-plugin cookiecutter template",
+          "url": "https://github.com/simonw/datasette-plugin",
+          "site": "github.com"
+        },
+        {
+          "title": "datasette-sparklines",
+          "url": "https://github.com/datasette/datasette-sparklines",
+          "site": "github.com"
+        },
+        {
+          "title": "on PyPI",
+          "url": "https://pypi.org/project/datasette-sparklines/",
+          "site": "pypi.org"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-24T22:58:15Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+      "links": [
+        {
+          "title": "Sharing SQLite databases with others on dbshare.town (Datasette",
+          "url": "https://datasette.io/videos/day-24-dbshare-town",
+          "site": "datasette.io"
+        },
+        {
+          "title": "dbshare.town",
+          "url": "https://dbshare.town/",
+          "site": "dbshare.town"
+        },
+        {
+          "title": "AT Protocol",
+          "url": "https://atproto.com/",
+          "site": "atproto.com"
+        }
+      ]
+    }
+  ]
+}
