@@ -1,0 +1,95 @@
+{
+  "source": "simonw",
+  "date": "2026-12-27",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-27T12:25:25Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "links": [
+        {
+          "title": "Publishing Git repos with a static site generator",
+          "url": "https://alexwlchan.net/2026/static-git/",
+          "site": "alexwlchan.net"
+        },
+        {
+          "title": "their public projects",
+          "url": "https://alexwlchan.net/projects/",
+          "site": "alexwlchan.net"
+        },
+        {
+          "title": "dumb protocol",
+          "url": "https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol",
+          "site": "git-scm.com"
+        },
+        {
+          "title": "Lobste.rs",
+          "url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site",
+          "site": "lobste.rs"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-27T11:54:04Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one",
+      "links": [
+        {
+          "title": "Endings and Beginnings",
+          "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+          "site": "lucumr.pocoo.org"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-27T10:05:56Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+      "links": [
+        {
+          "title": "My comment",
+          "url": "https://news.ycombinator.com/item?id=51035138#51072289",
+          "site": "news.ycombinator.com"
+        },
+        {
+          "title": "You Can't Force People to Fix Things: An Interview with Colin Pe",
+          "url": "https://news.ycombinator.com/item?id=51035138",
+          "site": "news.ycombinator.com"
+        }
+      ]
+    }
+  ]
+}
