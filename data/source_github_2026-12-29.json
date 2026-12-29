@@ -1,0 +1,57 @@
+{
+  "source": "github",
+  "date": "2026-12-29",
+  "stories": [
+    {
+      "source": "github",
+      "title": "gflow4ai — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images a…",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "author": "andrew-babo",
+      "external_id": "andrew-babo/gflow4ai",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-29T09:47:29Z",
+      "score": 1845,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux a…",
+      "url": "https://github.com/zhinea/tinydroid",
+      "author": "zhinea",
+      "external_id": "zhinea/tinydroid",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-28T04:20:34Z",
+      "score": 1648,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "Droidmony — HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "author": "NarYuki",
+      "external_id": "NarYuki/Droidmony",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-28T08:05:24Z",
+      "score": 1203,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "links": []
+    }
+  ]
+}
