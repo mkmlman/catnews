@@ -1,0 +1,57 @@
+{
+  "source": "github",
+  "date": "2026-12-30",
+  "stories": [
+    {
+      "source": "github",
+      "title": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "author": "constantterm",
+      "external_id": "constantterm/gln",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-29T06:10:22Z",
+      "score": 2102,
+      "comments": null,
+      "hn_url": null,
+      "snippet": null,
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "OpenFactory — The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in…",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "author": "AgentlyLabs",
+      "external_id": "AgentlyLabs/OpenFactory",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-24T15:28:49Z",
+      "score": 1284,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "links": []
+    },
+    {
+      "source": "github",
+      "title": "anime-pilot — An anime character built from code in Clay Engine",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "author": "andrewtdiz",
+      "external_id": "andrewtdiz/anime-pilot",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-26T03:51:49Z",
+      "score": 1219,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "An anime character built from code in Clay Engine",
+      "links": []
+    }
+  ]
+}
