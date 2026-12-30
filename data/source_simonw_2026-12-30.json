@@ -1,0 +1,242 @@
+{
+  "source": "simonw",
+  "date": "2026-12-30",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-30T12:44:22Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+      "links": [
+        {
+          "title": "Helen Toner",
+          "url": "https://twitter.com/hlntnr/status/2138042531569188966",
+          "site": "twitter.com"
+        },
+        {
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "site": "blog.google"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-30T01:28:11Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "links": []
+    },
+    {
+      "source": "simonw",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-30T01:19:23Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+      "links": [
+        {
+          "title": "Amos Wenger",
+          "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
+          "site": "fasterthanli.me"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-29T20:24:35Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an",
+      "links": [
+        {
+          "title": "a short daily video",
+          "url": "https://datasette.io/advent#2026",
+          "site": "datasette.io"
+        },
+        {
+          "title": "12 days of OpenAI",
+          "url": "https://openai.com/12-days/",
+          "site": "openai.com"
+        },
+        {
+          "title": "datasette-llama-server",
+          "url": "https://datasette.io/videos/day-9-local-llms",
+          "site": "datasette.io"
+        },
+        {
+          "title": "sqlite-utils migrations --record",
+          "url": "https://datasette.io/videos/day-10-migrations",
+          "site": "datasette.io"
+        },
+        {
+          "title": "in sqlite-utils",
+          "url": "https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-3",
+          "site": "sqlite-utils.datasette.io"
+        },
+        {
+          "title": "datasette-graphql integration with Datasette Agent",
+          "url": "https://datasette.io/videos/day-11-graphql",
+          "site": "datasette.io"
+        },
+        {
+          "title": "datasette-graphql plugin",
+          "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0",
+          "site": "github.com"
+        },
+        {
+          "title": "datasette-auth-atproto",
+          "url": "https://datasette.io/videos/day-12-bluesky",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Datasette extract columns",
+          "url": "https://datasette.io/videos/day-14-extract-columns",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Datasette 1.0a49",
+          "url": "https://docs.datasette.io/en/latest/changelog.html#a49-2026-12-15",
+          "site": "docs.datasette.io"
+        },
+        {
+          "title": "datasette-agent-sandbox-sprites",
+          "url": "https://datasette.io/videos/day-15-fly-sprites",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Fly.io Sprites v2",
+          "url": "https://fly.io/blog/sprites-2/",
+          "site": "fly.io"
+        },
+        {
+          "title": "datasette-enrichments redesigned and integrated with Datasette A",
+          "url": "https://datasette.io/videos/day-16-datasette-enrichments",
+          "site": "datasette.io"
+        },
+        {
+          "title": "datasette-import-from-url and datasette-open-data-search",
+          "url": "https://datasette.io/videos/day-18-search-open-data-portals",
+          "site": "datasette.io"
+        },
+        {
+          "title": "The <datasette-lite> web component",
+          "url": "https://datasette.io/videos/day-20-datasette-lite-web-component",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Datasette Edit",
+          "url": "https://datasette.io/videos/day-23-datasette-edit",
+          "site": "datasette.io"
+        },
+        {
+          "title": "edit.datasette.io",
+          "url": "https://edit.datasette.io/",
+          "site": "edit.datasette.io"
+        },
+        {
+          "title": "Datasette Paper, collaborative markdown documents inside of Data",
+          "url": "https://datasette.io/videos/day-17-datasette-paper",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Datasette Paper",
+          "url": "https://github.com/datasette/datasette-paper",
+          "site": "github.com"
+        },
+        {
+          "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL",
+          "url": "https://datasette.io/videos/day-22-opentelemetry-traces",
+          "site": "datasette.io"
+        },
+        {
+          "title": "back in Datasette 1.0a41 in September",
+          "url": "https://docs.datasette.io/en/latest/changelog.html#a41-2026-09-24",
+          "site": "docs.datasette.io"
+        },
+        {
+          "title": "Sharing SQLite databases with others on dbshare.town",
+          "url": "https://datasette.io/videos/day-24-dbshare-town",
+          "site": "datasette.io"
+        },
+        {
+          "title": "dbshare.town",
+          "url": "https://dbshare.town",
+          "site": "dbshare.town"
+        },
+        {
+          "title": "Descript",
+          "url": "https://www.descript.com",
+          "site": "descript.com"
+        },
+        {
+          "title": "collected here",
+          "url": "https://datasette.io/videos",
+          "site": "datasette.io"
+        },
+        {
+          "title": "video-transcript-page skill",
+          "url": "https://github.com/simonw/skills/blob/main/video-transcript-page/SKILL.md",
+          "site": "github.com"
+        },
+        {
+          "title": "Timmy6942025/reusemac",
+          "url": "https://github.com/Timmy6942025/reusemac",
+          "site": "github.com"
+        },
+        {
+          "title": "Large CSV imports in Datasette",
+          "url": "https://datasette.io/videos/day-1-csv-imports",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Datasette Charts",
+          "url": "https://datasette.io/videos/day-2-charts",
+          "site": "datasette.io"
+        },
+        {
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite",
+          "url": "https://datasette.io/videos/day-5-datasette-agent",
+          "site": "datasette.io"
+        }
+      ]
+    }
+  ]
+}
