@@ -1,0 +1,140 @@
+{
+  "source": "simonw",
+  "date": "2027-01-01",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2027-01-01T01:39:12Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins",
+      "links": [
+        {
+          "title": "Ben Collins",
+          "url": "https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q",
+          "site": "bsky.app"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-31T23:47:39Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm()",
+      "links": [
+        {
+          "title": "unkernel",
+          "url": "https://github.com/pithings/unkernel",
+          "site": "github.com"
+        },
+        {
+          "title": "Pooya Parsa",
+          "url": "https://github.com/pi0",
+          "site": "github.com"
+        },
+        {
+          "title": "Nitro",
+          "url": "https://nitro.build/",
+          "site": "nitro.build"
+        },
+        {
+          "title": "UnJS",
+          "url": "https://github.com/unjs",
+          "site": "github.com"
+        },
+        {
+          "title": "in November",
+          "url": "https://x.com/_pi0_/status/2122108016845566358",
+          "site": "x.com"
+        },
+        {
+          "title": "unkernel-rs",
+          "url": "https://github.com/NJannasch/unkernel-rs",
+          "site": "github.com"
+        },
+        {
+          "title": "Wasmtime",
+          "url": "https://wasmtime.dev",
+          "site": "wasmtime.dev"
+        },
+        {
+          "title": "computerplease",
+          "url": "https://github.com/southpolesteve/computerplease",
+          "site": "github.com"
+        }
+      ]
+    },
+    {
+      "source": "simonw",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2026-12-31T23:33:36Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] T",
+      "links": [
+        {
+          "title": "on October 12th",
+          "url": "https://spacexsi.com/legal/terms-of-service/previous-2026-10-12",
+          "site": "spacexsi.com"
+        },
+        {
+          "title": "announced Grok 5",
+          "url": "https://spacexsi.com/news/grok-5",
+          "site": "spacexsi.com"
+        },
+        {
+          "title": "score it equal to Gemini 4 Neon",
+          "url": "https://artificialanalysis.ai/articles/grok-5",
+          "site": "artificialanalysis.ai"
+        },
+        {
+          "title": "River-1-Base",
+          "url": "https://river.ai/river-1-base",
+          "site": "river.ai"
+        },
+        {
+          "title": "is a",
+          "url": "https://twitter.com/river_ai_inc/status/2138699333369495631",
+          "site": "twitter.com"
+        },
+        {
+          "title": "5.32 TB",
+          "url": "https://huggingface.co/riverai-org/River-1-Base",
+          "site": "huggingface.co"
+        },
+        {
+          "title": "an open weight license",
+          "url": "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE",
+          "site": "huggingface.co"
+        }
+      ]
+    }
+  ]
+}
