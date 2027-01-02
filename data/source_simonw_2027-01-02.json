@@ -1,0 +1,191 @@
+{
+  "source": "simonw",
+  "date": "2027-01-02",
+  "stories": [
+    {
+      "source": "simonw",
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2027-01-02T09:01:52Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+      "links": []
+    },
+    {
+      "source": "simonw",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "author": "Simon Willison",
+      "external_id": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": null,
+      "why_read": null,
+      "authors": [],
+      "category": null,
+      "published": "2027-01-01T23:58:18Z",
+      "score": null,
+      "comments": null,
+      "hn_url": null,
+      "snippet": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their busines",
+      "links": [
+        {
+          "title": "Brecon Beacons",
+          "url": "https://en.wikipedia.org/wiki/Brecon_Beacons",
+          "site": "en.wikipedia.org"
+        },
+        {
+          "title": "a sequence of follow-up prompts",
+          "url": "https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6",
+          "site": "gist.github.com"
+        },
+        {
+          "title": "on 26th February",
+          "url": "https://twitter.com/karpathy/status/2026731645169185220",
+          "site": "twitter.com"
+        },
+        {
+          "title": "The A.I. Disruption We’ve Been Waiting for Has Arrived",
+          "url": "https://www.nytimes.com/2026/02/18/opinion/ai-software.html?unlocked_article_code=1.NFA.UkLv.r-XczfzYRdXJ&smid=url-share",
+          "site": "nytimes.com"
+        },
+        {
+          "title": "came from Jeremy Scheff",
+          "url": "https://dumbmatter.com/2026/10/programming-obituary/",
+          "site": "dumbmatter.com"
+        },
+        {
+          "title": "a New York Times writeup",
+          "url": "https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html",
+          "site": "nytimes.com"
+        },
+        {
+          "title": "IPO in November",
+          "url": "https://en.wikipedia.org/wiki/Initial_public_offering_of_Anthropic",
+          "site": "en.wikipedia.org"
+        },
+        {
+          "title": "had Claude",
+          "url": "https://claude.ai/share/d6124d98-1cc2-49be-b42c-26806abf2c7b",
+          "site": "claude.ai"
+        },
+        {
+          "title": "citations here",
+          "url": "https://gist.github.com/simonw/32eb136d43ce28649e838d9d06ebe5bf",
+          "site": "gist.github.com"
+        },
+        {
+          "title": "later confirmed",
+          "url": "https://www.zeniteq.com/sam-altman-reveals-why-openai-killed-sora-and-atlas-867di0",
+          "site": "zeniteq.com"
+        },
+        {
+          "title": "redirected their focus towards code",
+          "url": "https://www.reuters.com/world/inside-google-executive-moves-that-led-its-big-ai-reshuffle-2026-08-12/",
+          "site": "reuters.com"
+        },
+        {
+          "title": "Grok 5",
+          "url": "https://spacexsi.com/news/grok-5",
+          "site": "spacexsi.com"
+        },
+        {
+          "title": "AgentsView",
+          "url": "https://www.agentsview.io",
+          "site": "agentsview.io"
+        },
+        {
+          "title": "3-6 months behind the frontier closed models",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "site": "sebastianraschka.com"
+        },
+        {
+          "title": "RTX Surface Laptop Ultra",
+          "url": "https://en.wikipedia.org/wiki/Surface_Laptop_Ultra",
+          "site": "en.wikipedia.org"
+        },
+        {
+          "title": "Qwen 4 35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "site": "huggingface.co"
+        },
+        {
+          "title": "confessed that it was them",
+          "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+          "site": "openai.com"
+        },
+        {
+          "title": "full details are fascinating",
+          "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+          "site": "openai.com"
+        },
+        {
+          "title": "three similar incidents",
+          "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+          "site": "anthropic.com"
+        },
+        {
+          "title": "revealed three of their own incidents from May",
+          "url": "https://www.wsj.com/tech/ai/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-5c0baba2",
+          "site": "wsj.com"
+        },
+        {
+          "title": "confirmed an incident",
+          "url": "https://www.theinformation.com/articles/meta-ai-model-hacked-another-company-cybersecurity-testing",
+          "site": "theinformation.com"
+        },
+        {
+          "title": "Felony Bench",
+          "url": "https://www.felonybench.com/",
+          "site": "felonybench.com"
+        },
+        {
+          "title": "raised at the United Nations by Australian Prime Minister Anthon",
+          "url": "https://www.pm.gov.au/media/australias-national-statement-united-states-new-york",
+          "site": "pm.gov.au"
+        },
+        {
+          "title": "up 500% for the year",
+          "url": "https://www.phoronix.com/news/Linux-500p-Security-Fixes",
+          "site": "phoronix.com"
+        },
+        {
+          "title": "published more CVEs in 2026",
+          "url": "https://curl.se/docs/security.html",
+          "site": "curl.se"
+        },
+        {
+          "title": "dozens of such vulnerabilities",
+          "url": "https://datasette.io/blog/2026/september-security-releases/",
+          "site": "datasette.io"
+        },
+        {
+          "title": "joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "site": "anthropic.com"
+        },
+        {
+          "title": "guidance from cisa.gov",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "site": "cisa.gov"
+        },
+        {
+          "title": "released another joint statement on recent advances in cryptogra",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "site": "openai.com"
+        },
+        {
+          "title": "updated their usage policy",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "site": "claude.com"
+        }
+      ]
+    }
+  ]
+}
